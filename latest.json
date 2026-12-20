@@ -1,6 +1,6 @@
 {
-    "version":  "0.7.62",
-    "url":  "https://github.com/davidradwan/giantaddons-releases/releases/download/v0.7.62/GiantAddons-0.7.62.jar",
-    "sha256":  "570ea89532c3bfbb3c1a5063036e410ba21bfe8e35491374bc3492f4d27df4cd",
-    "notes":  "Frosted Glass: remove hard-edged reflection band"
+    "version":  "0.7.63",
+    "url":  "https://github.com/davidradwan/giantaddons-releases/releases/download/v0.7.63/GiantAddons-0.7.63.jar",
+    "sha256":  "ea29a1566c71817a6c93a2e77ff8cf603d5b08542a8a85f9491fecb9448114b4",
+    "notes":  "Master GUI: preview circles removed, Frosted edge fix"
 }
