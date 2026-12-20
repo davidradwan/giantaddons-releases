@@ -1,6 +1,6 @@
 {
-    "version":  "0.7.44",
-    "url":  "https://github.com/davidradwan/giantaddons-releases/releases/download/v0.7.44/GiantAddons-0.7.44.jar",
-    "sha256":  "1cb1893cd56c1bbc49912474c28a2f8ec917e391e0a4ea9db8c590bc80ae6499",
-    "notes":  "Fix: the update card is now centred on the screen."
+    "version":  "0.7.45",
+    "url":  "https://github.com/davidradwan/giantaddons-releases/releases/download/v0.7.45/GiantAddons-0.7.45.jar",
+    "sha256":  "9194da173c872dbc4f624d7797ebfbd04318581bbfb5b57917e74be9ee21125b",
+    "notes":  "New: a thank-you toast on the main screen after you update."
 }
