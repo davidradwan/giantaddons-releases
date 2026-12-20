@@ -1,6 +1,6 @@
 {
-    "version":  "0.7.48",
-    "url":  "https://github.com/davidradwan/giantaddons-releases/releases/download/v0.7.48/GiantAddons-0.7.48.jar",
-    "sha256":  "4db547326fb871592837bde7f4260d126117d5b71996040535ea7b1b991210b2",
-    "notes":  "Fancy opening animation (star logo intro)."
+    "version":  "0.7.49",
+    "url":  "https://github.com/davidradwan/giantaddons-releases/releases/download/v0.7.49/GiantAddons-0.7.49.jar",
+    "sha256":  "19d998267dd99ce4b83ded9fd319ab8f9925f13d6f54dea233b93342c2343f64",
+    "notes":  "Removed the Fancy opening animation."
 }
