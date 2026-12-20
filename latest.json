@@ -1,6 +1,6 @@
 {
-    "version":  "0.7.46",
-    "url":  "https://github.com/davidradwan/giantaddons-releases/releases/download/v0.7.46/GiantAddons-0.7.46.jar",
-    "sha256":  "6a0366ff6c1a3e22d7833d4a40cea922bfe6de3fc5e13f907e09d8ca55203d5f",
-    "notes":  "Animated icons in the left rail."
+    "version":  "0.7.47",
+    "url":  "https://github.com/davidradwan/giantaddons-releases/releases/download/v0.7.47/GiantAddons-0.7.47.jar",
+    "sha256":  "9dbaf8704fae89356d96a0b3c95690f86c784fbe2c9954c1d6fed83583c3ab72",
+    "notes":  "Fix: the update card is now truly centred."
 }
