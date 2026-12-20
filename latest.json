@@ -1,6 +1,6 @@
 {
-    "version":  "0.7.70",
-    "url":  "https://github.com/davidradwan/giantaddons-releases/releases/download/v0.7.70/GiantAddons-0.7.70.jar",
-    "sha256":  "a863e8b024c9f974ec66aad5b51fc3a05dc95542b2c5ee22e116afa5f55ca471",
-    "notes":  "Obsidian Vault: experimental galaxy GUI (Master GUI \u003e Experimental)"
+    "version":  "1.2.92",
+    "url":  "https://github.com/davidradwan/giantaddons-releases/releases/download/v1.2.92/GiantAddons-1.2.92.jar",
+    "sha256":  "d5f6a57ab8317008bdb874c58347c0ca15d172118908fd352c888c599d013510",
+    "notes":  "Major overhaul: Master GUI presets and the Obsidian Vault galaxy."
 }
