@@ -1,6 +1,6 @@
 {
-    "version":  "0.7.53",
-    "url":  "https://github.com/davidradwan/giantaddons-releases/releases/download/v0.7.53/GiantAddons-0.7.53.jar",
-    "sha256":  "5931a59ffda67f218e474ff2105ebed549a181ee651ad7cf8ea72ddb02f2076d",
-    "notes":  "Menu performance improvements (no visual change)."
+    "version":  "0.7.60",
+    "url":  "https://github.com/davidradwan/giantaddons-releases/releases/download/v0.7.60/GiantAddons-0.7.60.jar",
+    "sha256":  "511e6443adc5204093df74021dfa359db196af26f6020eac6e7aa48f04ae10c1",
+    "notes":  "Master GUI: five switchable looks (Original, Default Glass, Minimal, Frosted Glass, AMOLED)"
 }
