@@ -1,6 +1,6 @@
 {
-    "version":  "0.7.51",
-    "url":  "https://github.com/davidradwan/giantaddons-releases/releases/download/v0.7.51/GiantAddons-0.7.51.jar",
-    "sha256":  "8b0e48eb59493540fc425a1d0d14163086f224818642412544bcebe2f6664f60",
-    "notes":  "Nametag page layout; quick styles keep Moving on."
+    "version":  "0.7.52",
+    "url":  "https://github.com/davidradwan/giantaddons-releases/releases/download/v0.7.52/GiantAddons-0.7.52.jar",
+    "sha256":  "e2d696b629ec667cea3b4404f20a2112fcc57d18ff0c9317edf421d165594753",
+    "notes":  "Friend sync: locked profile no longer shows an error."
 }
