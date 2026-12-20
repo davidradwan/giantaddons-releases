@@ -1,6 +1,6 @@
 {
-    "version":  "0.7.60",
-    "url":  "https://github.com/davidradwan/giantaddons-releases/releases/download/v0.7.60/GiantAddons-0.7.60.jar",
-    "sha256":  "511e6443adc5204093df74021dfa359db196af26f6020eac6e7aa48f04ae10c1",
-    "notes":  "Master GUI: five switchable looks (Original, Default Glass, Minimal, Frosted Glass, AMOLED)"
+    "version":  "0.7.61",
+    "url":  "https://github.com/davidradwan/giantaddons-releases/releases/download/v0.7.61/GiantAddons-0.7.61.jar",
+    "sha256":  "e6be3747dae07db61811197e03a07b5fb9f6a1a3745fb231f4d653f1586da9e6",
+    "notes":  "Master GUI polish: flat preset headings, preview clipping"
 }
