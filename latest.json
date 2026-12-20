@@ -1,0 +1,6 @@
+{
+    "version":  "0.7.40",
+    "url":  "https://github.com/davidradwan/giantaddons-releases/releases/download/v0.7.40/GiantAddons-0.7.40.jar",
+    "sha256":  "46f94081a821ad0e8855714e92c2e55df15a7a19da1462d6774fd9a7476ae463",
+    "notes":  "First public release: module menu, themes, updater."
+}
