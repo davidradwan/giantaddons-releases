@@ -1,6 +1,6 @@
 {
-    "version":  "0.7.49",
-    "url":  "https://github.com/davidradwan/giantaddons-releases/releases/download/v0.7.49/GiantAddons-0.7.49.jar",
-    "sha256":  "19d998267dd99ce4b83ded9fd319ab8f9925f13d6f54dea233b93342c2343f64",
-    "notes":  "Removed the Fancy opening animation."
+    "version":  "0.7.50",
+    "url":  "https://github.com/davidradwan/giantaddons-releases/releases/download/v0.7.50/GiantAddons-0.7.50.jar",
+    "sha256":  "fe8f7b5f41e5630cbb9efa597ef80831fc44e406db17492ee39c30ff90d366b9",
+    "notes":  "Corner glow now adapts to light colour schemes."
 }
