@@ -1,6 +1,6 @@
 {
-    "version":  "0.7.43",
-    "url":  "https://github.com/davidradwan/giantaddons-releases/releases/download/v0.7.43/GiantAddons-0.7.43.jar",
-    "sha256":  "ad9a551e2992cec553d0ed301618e0c2ed67033d4390d1989641665f80195ad9",
-    "notes":  "Better close cross and Updater icon, Updater page with auto update, module icons, public releases."
+    "version":  "0.7.44",
+    "url":  "https://github.com/davidradwan/giantaddons-releases/releases/download/v0.7.44/GiantAddons-0.7.44.jar",
+    "sha256":  "1cb1893cd56c1bbc49912474c28a2f8ec917e391e0a4ea9db8c590bc80ae6499",
+    "notes":  "Fix: the update card is now centred on the screen."
 }
