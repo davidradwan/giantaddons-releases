@@ -1,6 +1,6 @@
 {
-    "version":  "0.7.50",
-    "url":  "https://github.com/davidradwan/giantaddons-releases/releases/download/v0.7.50/GiantAddons-0.7.50.jar",
-    "sha256":  "fe8f7b5f41e5630cbb9efa597ef80831fc44e406db17492ee39c30ff90d366b9",
-    "notes":  "Corner glow now adapts to light colour schemes."
+    "version":  "0.7.51",
+    "url":  "https://github.com/davidradwan/giantaddons-releases/releases/download/v0.7.51/GiantAddons-0.7.51.jar",
+    "sha256":  "8b0e48eb59493540fc425a1d0d14163086f224818642412544bcebe2f6664f60",
+    "notes":  "Nametag page layout; quick styles keep Moving on."
 }
