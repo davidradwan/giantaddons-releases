@@ -1,6 +1,6 @@
 {
-    "version":  "0.7.52",
-    "url":  "https://github.com/davidradwan/giantaddons-releases/releases/download/v0.7.52/GiantAddons-0.7.52.jar",
-    "sha256":  "e2d696b629ec667cea3b4404f20a2112fcc57d18ff0c9317edf421d165594753",
-    "notes":  "Friend sync: locked profile no longer shows an error."
+    "version":  "0.7.53",
+    "url":  "https://github.com/davidradwan/giantaddons-releases/releases/download/v0.7.53/GiantAddons-0.7.53.jar",
+    "sha256":  "5931a59ffda67f218e474ff2105ebed549a181ee651ad7cf8ea72ddb02f2076d",
+    "notes":  "Menu performance improvements (no visual change)."
 }
