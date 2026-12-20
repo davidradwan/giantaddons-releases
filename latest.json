@@ -1,6 +1,6 @@
 {
-    "version":  "0.7.47",
-    "url":  "https://github.com/davidradwan/giantaddons-releases/releases/download/v0.7.47/GiantAddons-0.7.47.jar",
-    "sha256":  "9dbaf8704fae89356d96a0b3c95690f86c784fbe2c9954c1d6fed83583c3ab72",
-    "notes":  "Fix: the update card is now truly centred."
+    "version":  "0.7.48",
+    "url":  "https://github.com/davidradwan/giantaddons-releases/releases/download/v0.7.48/GiantAddons-0.7.48.jar",
+    "sha256":  "4db547326fb871592837bde7f4260d126117d5b71996040535ea7b1b991210b2",
+    "notes":  "Fancy opening animation (star logo intro)."
 }
