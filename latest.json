@@ -1,6 +1,6 @@
 {
-    "version":  "0.7.61",
-    "url":  "https://github.com/davidradwan/giantaddons-releases/releases/download/v0.7.61/GiantAddons-0.7.61.jar",
-    "sha256":  "e6be3747dae07db61811197e03a07b5fb9f6a1a3745fb231f4d653f1586da9e6",
-    "notes":  "Master GUI polish: flat preset headings, preview clipping"
+    "version":  "0.7.62",
+    "url":  "https://github.com/davidradwan/giantaddons-releases/releases/download/v0.7.62/GiantAddons-0.7.62.jar",
+    "sha256":  "570ea89532c3bfbb3c1a5063036e410ba21bfe8e35491374bc3492f4d27df4cd",
+    "notes":  "Frosted Glass: remove hard-edged reflection band"
 }
