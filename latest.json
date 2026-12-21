@@ -1,6 +1,6 @@
 {
-    "version":  "1.3.2",
-    "url":  "https://github.com/davidradwan/giantaddons-releases/releases/download/v1.3.2/GiantAddons-1.3.2.jar",
-    "sha256":  "c59d2b5e44a3e5d94f4f0f5ba5ffea18cf8c32199847f64e6efd42f91866780e",
-    "notes":  "Obsidian Vault now asks before opening and is marked heavily experimental"
+    "version":  "1.3.4",
+    "url":  "https://github.com/davidradwan/giantaddons-releases/releases/download/v1.3.4/GiantAddons-1.3.4.jar",
+    "sha256":  "7efa3ea80813d77cca1d30c76fb3ba165b9b366e7daaf88b1aa6777c96300983",
+    "notes":  "Fixed: the Obsidian Vault popup and galaxy did not react to clicks properly"
 }
