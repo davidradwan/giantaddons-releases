@@ -1,6 +1,6 @@
 {
-    "version":  "1.2.92",
-    "url":  "https://github.com/davidradwan/giantaddons-releases/releases/download/v1.2.92/GiantAddons-1.2.92.jar",
-    "sha256":  "d5f6a57ab8317008bdb874c58347c0ca15d172118908fd352c888c599d013510",
-    "notes":  "Major overhaul: Master GUI presets and the Obsidian Vault galaxy."
+    "version":  "1.3.0",
+    "url":  "https://github.com/davidradwan/giantaddons-releases/releases/download/v1.3.0/GiantAddons-1.3.0.jar",
+    "sha256":  "d1e06ab52fdb6e7c2815b825ba445ec9201bb74570c0b6ac8de959560f7ade30",
+    "notes":  "Obsidian Vault: your settings are now a real 3D galaxy you can fly through"
 }
