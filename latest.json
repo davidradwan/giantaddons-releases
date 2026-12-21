@@ -1,6 +1,6 @@
 {
-    "version":  "1.3.0",
-    "url":  "https://github.com/davidradwan/giantaddons-releases/releases/download/v1.3.0/GiantAddons-1.3.0.jar",
-    "sha256":  "d1e06ab52fdb6e7c2815b825ba445ec9201bb74570c0b6ac8de959560f7ade30",
-    "notes":  "Obsidian Vault: your settings are now a real 3D galaxy you can fly through"
+    "version":  "1.3.2",
+    "url":  "https://github.com/davidradwan/giantaddons-releases/releases/download/v1.3.2/GiantAddons-1.3.2.jar",
+    "sha256":  "c59d2b5e44a3e5d94f4f0f5ba5ffea18cf8c32199847f64e6efd42f91866780e",
+    "notes":  "Obsidian Vault now asks before opening and is marked heavily experimental"
 }
