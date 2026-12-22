@@ -1,6 +1,6 @@
 {
-    "version":  "1.3.26",
-    "url":  "https://github.com/davidradwan/giantaddons-releases/releases/download/v1.3.26/GiantAddons-1.3.26.jar",
-    "sha256":  "359cff1d47da4b86c9e269626bf5bc87c995500f60fa57ae47c69f0ea0fc6c4d",
-    "notes":  "Nametag studio preview shows your own SkyBlock level"
+    "version":  "1.3.30",
+    "url":  "https://github.com/davidradwan/giantaddons-releases/releases/download/v1.3.30/GiantAddons-1.3.30.jar",
+    "sha256":  "d67bb2b18caf2c92bfa8cf8198452ed6aeb1a45ea1dc7645977e5861494f7f3d",
+    "notes":  "New Item Visuals module: 1.8.9 sword block on right click"
 }
