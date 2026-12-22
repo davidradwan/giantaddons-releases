@@ -1,6 +1,6 @@
 {
-    "version":  "1.3.6",
-    "url":  "https://github.com/davidradwan/giantaddons-releases/releases/download/v1.3.6/GiantAddons-1.3.6.jar",
-    "sha256":  "0f152dd3359d1ea65583ae329bd25c744618bc03d9ae09ee22e67ef635e7daed",
-    "notes":  "Friends now see updates to the developer\u0027s nametag"
+    "version":  "1.3.14",
+    "url":  "https://github.com/davidradwan/giantaddons-releases/releases/download/v1.3.14/GiantAddons-1.3.14.jar",
+    "sha256":  "d28756c854fe2c79b8fe4797267be15d747f21ddae5446d00b5a07289edc6a04",
+    "notes":  "New full-screen nametag studio: preset cards, live preview, gradient editor and colour picker"
 }
