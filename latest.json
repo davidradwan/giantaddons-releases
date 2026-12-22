@@ -1,6 +1,6 @@
 {
-    "version":  "1.3.4",
-    "url":  "https://github.com/davidradwan/giantaddons-releases/releases/download/v1.3.4/GiantAddons-1.3.4.jar",
-    "sha256":  "7efa3ea80813d77cca1d30c76fb3ba165b9b366e7daaf88b1aa6777c96300983",
-    "notes":  "Fixed: the Obsidian Vault popup and galaxy did not react to clicks properly"
+    "version":  "1.3.6",
+    "url":  "https://github.com/davidradwan/giantaddons-releases/releases/download/v1.3.6/GiantAddons-1.3.6.jar",
+    "sha256":  "0f152dd3359d1ea65583ae329bd25c744618bc03d9ae09ee22e67ef635e7daed",
+    "notes":  "Friends now see updates to the developer\u0027s nametag"
 }
