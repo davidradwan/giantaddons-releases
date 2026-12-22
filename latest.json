@@ -1,6 +1,6 @@
 {
-    "version":  "1.3.30",
-    "url":  "https://github.com/davidradwan/giantaddons-releases/releases/download/v1.3.30/GiantAddons-1.3.30.jar",
-    "sha256":  "d67bb2b18caf2c92bfa8cf8198452ed6aeb1a45ea1dc7645977e5861494f7f3d",
-    "notes":  "New Item Visuals module: 1.8.9 sword block on right click"
+    "version":  "1.3.36",
+    "url":  "https://github.com/davidradwan/giantaddons-releases/releases/download/v1.3.36/GiantAddons-1.3.36.jar",
+    "sha256":  "787eba24efe7ac121e119277277ac1d66b3cd7b5a3f6fa426ea6ae6d7ebd61dd",
+    "notes":  "Item Visuals: in-place swing, swing speed and item size"
 }
