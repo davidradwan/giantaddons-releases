@@ -1,6 +1,6 @@
 {
-    "version":  "1.3.41",
-    "url":  "https://github.com/davidradwan/giantaddons-releases/releases/download/v1.3.41/GiantAddons-1.3.41.jar",
-    "sha256":  "dd6ee691a529032a48e10a15422faf6ef3343a1f50fb0f2b6f927a33a59719c3",
-    "notes":  "In-place swing tips straight forward, no sideways roll"
+    "version":  "1.3.42",
+    "url":  "https://github.com/davidradwan/giantaddons-releases/releases/download/v1.3.42/GiantAddons-1.3.42.jar",
+    "sha256":  "f8f49a801d2a458cd64ba2aa2b801054cdf02b4c4d36f0e24ef21e1f1e5f862c",
+    "notes":  "In-place swing gets a small sideways lean"
 }
