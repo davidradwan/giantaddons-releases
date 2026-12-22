@@ -1,6 +1,6 @@
 {
-    "version":  "1.3.40",
-    "url":  "https://github.com/davidradwan/giantaddons-releases/releases/download/v1.3.40/GiantAddons-1.3.40.jar",
-    "sha256":  "41e09d4491c7f13a57fdd31336f998b53e96734cf220ca113c296244e7ec837c",
-    "notes":  "Item Visuals: item position, no sway, no re-equip animation"
+    "version":  "1.3.41",
+    "url":  "https://github.com/davidradwan/giantaddons-releases/releases/download/v1.3.41/GiantAddons-1.3.41.jar",
+    "sha256":  "dd6ee691a529032a48e10a15422faf6ef3343a1f50fb0f2b6f927a33a59719c3",
+    "notes":  "In-place swing tips straight forward, no sideways roll"
 }
