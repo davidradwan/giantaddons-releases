@@ -1,6 +1,6 @@
 {
-    "version":  "1.3.75",
-    "url":  "https://github.com/davidradwan/giantaddons-releases/releases/download/v1.3.75/GiantAddons-1.3.75.jar",
-    "sha256":  "3d9d129661c50679ffc4b44a33ca3456ca382b35e47561ba03eab06980aeb4bd",
-    "notes":  "Your own arms now hold the sword during the inspect animation"
+    "version":  "1.3.80",
+    "url":  "https://github.com/davidradwan/giantaddons-releases/releases/download/v1.3.80/GiantAddons-1.3.80.jar",
+    "sha256":  "b7eb1816f367f8411b96523273a821558482bc1df033e2eeb93de02f6a42420f",
+    "notes":  "Inspect hands shrink with your sword and no longer clip into it; item size stops at Minecraft\u0027s own; the tab rail stays inside the menu"
 }
