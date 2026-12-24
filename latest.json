@@ -1,6 +1,6 @@
 {
-    "version":  "1.3.82",
-    "url":  "https://github.com/davidradwan/giantaddons-releases/releases/download/v1.3.82/GiantAddons-1.3.82.jar",
-    "sha256":  "df72a2525edbceb4534d8a4a05af601ddcd3a96d8ec4cbf3b434c3ae2afa5a43",
-    "notes":  "Inspect: with a smaller sword your arms are shorter too, no longer stretched"
+    "version":  "1.3.85",
+    "url":  "https://github.com/davidradwan/giantaddons-releases/releases/download/v1.3.85/GiantAddons-1.3.85.jar",
+    "sha256":  "84c5a5cae23dfdc603d12478d91e3795c9b522d9ddec5f44e9b90f408996826f",
+    "notes":  "Change the inspect key right in the Inspect Animations module"
 }
