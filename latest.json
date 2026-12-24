@@ -1,6 +1,6 @@
 {
-    "version":  "1.3.56",
-    "url":  "https://github.com/davidradwan/giantaddons-releases/releases/download/v1.3.56/GiantAddons-1.3.56.jar",
-    "sha256":  "d21db54abc933106033738e29497c533a242bbc0ec329ab2bc010789bce1e347",
-    "notes":  "Galaxy Mode: pick the 3D galaxy as your GUI (Master GUI page). New opening and closing animations, opens without a stop and runs faster."
+    "version":  "1.3.63",
+    "url":  "https://github.com/davidradwan/giantaddons-releases/releases/download/v1.3.63/GiantAddons-1.3.63.jar",
+    "sha256":  "40f004e0bd4c627b38da2e22fc5ee1e9e85226cf9c50cda67a7074189f57a9a8",
+    "notes":  "Item inspect animations: press I (Call of Duty or toss and catch)"
 }
