@@ -1,16 +1,16 @@
 {
-    "version":  "1.3.88",
-    "url":  "https://github.com/davidradwan/giantaddons-releases/releases/download/v1.3.88/GiantAddons-1.3.88.jar",
-    "sha256":  "68b4b76248bceadbce04a8d1e63982f251fec91006e0e1d89a166820d102a46e",
-    "notes":  "The updater now gets the right file for your Minecraft version (26.3 or 26.2)",
+    "version":  "1.3.95",
+    "url":  "https://github.com/davidradwan/giantaddons-releases/releases/download/v1.3.95/GiantAddons-1.3.95.jar",
+    "sha256":  "c4b213617818bc42155c89c768f43b5b41cc2f4c76e1f04914ebb6ac4906870a",
+    "notes":  "New Crosshair module: draw your own crosshair, or import a Lunar code",
     "files":  {
                   "26.3":  {
-                               "url":  "https://github.com/davidradwan/giantaddons-releases/releases/download/v1.3.88/GiantAddons-1.3.88.jar",
-                               "sha256":  "68b4b76248bceadbce04a8d1e63982f251fec91006e0e1d89a166820d102a46e"
+                               "url":  "https://github.com/davidradwan/giantaddons-releases/releases/download/v1.3.95/GiantAddons-1.3.95.jar",
+                               "sha256":  "c4b213617818bc42155c89c768f43b5b41cc2f4c76e1f04914ebb6ac4906870a"
                            },
                   "26.2":  {
-                               "url":  "https://github.com/davidradwan/giantaddons-releases/releases/download/v1.3.88/GiantAddons-mc26.2-1.3.88.jar",
-                               "sha256":  "d059906af46ebe4f2b31ebf715562a7bafbd99e8c0b3443bf5793c11c28a7207"
+                               "url":  "https://github.com/davidradwan/giantaddons-releases/releases/download/v1.3.95/GiantAddons-mc26.2-1.3.95.jar",
+                               "sha256":  "94a6b938daecf409dee3cc3de760771b0e4ab3522c7e99cefb903bfa87fe5368"
                            }
               }
 }
