@@ -1,16 +1,16 @@
 {
-    "version":  "1.4.42",
-    "url":  "https://github.com/davidradwan/giantaddons-releases/releases/download/v1.4.42/GiantAddons-1.4.42.jar",
-    "sha256":  "dc9a9d3becd4da12831e1b52825829d874346e6e2cb7cb059ea8590209d2fad9",
-    "notes":  "Infinileap throw now looks and falls like a real one",
+    "version":  "1.4.52",
+    "url":  "https://github.com/davidradwan/giantaddons-releases/releases/download/v1.4.52/GiantAddons-1.4.52.jar",
+    "sha256":  "a210344a963047fdbb3ad458f2bb4bec5c8728e1c2c85c47be52b84f339bc14d",
+    "notes":  "Galaxy Mode removed, and a more realistic rare Infinileap inspect",
     "files":  {
                   "26.3":  {
-                               "url":  "https://github.com/davidradwan/giantaddons-releases/releases/download/v1.4.42/GiantAddons-1.4.42.jar",
-                               "sha256":  "dc9a9d3becd4da12831e1b52825829d874346e6e2cb7cb059ea8590209d2fad9"
+                               "url":  "https://github.com/davidradwan/giantaddons-releases/releases/download/v1.4.52/GiantAddons-1.4.52.jar",
+                               "sha256":  "a210344a963047fdbb3ad458f2bb4bec5c8728e1c2c85c47be52b84f339bc14d"
                            },
                   "26.2":  {
-                               "url":  "https://github.com/davidradwan/giantaddons-releases/releases/download/v1.4.42/GiantAddons-mc26.2-1.4.42.jar",
-                               "sha256":  "ade55131c828917aa81966fb30f8f1469ec1d8beba9ea8653bdac6f0c1f52d28"
+                               "url":  "https://github.com/davidradwan/giantaddons-releases/releases/download/v1.4.52/GiantAddons-mc26.2-1.4.52.jar",
+                               "sha256":  "e22fd66491b5024f0ccc5efd879cec5d7c7185f6a8bffcf3c7f1a00224f05e24"
                            }
               }
 }
