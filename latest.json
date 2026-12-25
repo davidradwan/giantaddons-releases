@@ -1,16 +1,16 @@
 {
-    "version":  "1.4.12",
-    "url":  "https://github.com/davidradwan/giantaddons-releases/releases/download/v1.4.12/GiantAddons-1.4.12.jar",
-    "sha256":  "ba5275dae77bd1dd79bca38020f1d489f5bff63747102b0ae1dae9f0d4478f66",
-    "notes":  "Rare bow inspect: the arrow sticks in your hand, and it bleeds.",
+    "version":  "1.4.17",
+    "url":  "https://github.com/davidradwan/giantaddons-releases/releases/download/v1.4.17/GiantAddons-1.4.17.jar",
+    "sha256":  "670e917499b26160dae1f59fef29797a1c5c0698b8ae866c53ad763a9f1ef6c0",
+    "notes":  "New hit marker with sound, red when you kill something. Switch and volume are on the Crosshair page.",
     "files":  {
                   "26.3":  {
-                               "url":  "https://github.com/davidradwan/giantaddons-releases/releases/download/v1.4.12/GiantAddons-1.4.12.jar",
-                               "sha256":  "ba5275dae77bd1dd79bca38020f1d489f5bff63747102b0ae1dae9f0d4478f66"
+                               "url":  "https://github.com/davidradwan/giantaddons-releases/releases/download/v1.4.17/GiantAddons-1.4.17.jar",
+                               "sha256":  "670e917499b26160dae1f59fef29797a1c5c0698b8ae866c53ad763a9f1ef6c0"
                            },
                   "26.2":  {
-                               "url":  "https://github.com/davidradwan/giantaddons-releases/releases/download/v1.4.12/GiantAddons-mc26.2-1.4.12.jar",
-                               "sha256":  "5ef095d78194f0aeedcc08ebf8cb0288211e795ae99caa7a344e12e028d43fb2"
+                               "url":  "https://github.com/davidradwan/giantaddons-releases/releases/download/v1.4.17/GiantAddons-mc26.2-1.4.17.jar",
+                               "sha256":  "5b71f5c846e764de54af30882e82491fcee1b46dbe61f4a16d4b444f85ff81e4"
                            }
               }
 }
