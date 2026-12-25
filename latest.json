@@ -1,16 +1,16 @@
 {
-    "version":  "1.4.26",
-    "url":  "https://github.com/davidradwan/giantaddons-releases/releases/download/v1.4.26/GiantAddons-1.4.26.jar",
-    "sha256":  "e35ef0b7a52cfe7a408bf2fc01f548d01964ec14cda1fbb285cc2ea9275178e8",
-    "notes":  "Pickaxe inspect: look at both sides, fling it up and catch it",
+    "version":  "1.4.31",
+    "url":  "https://github.com/davidradwan/giantaddons-releases/releases/download/v1.4.31/GiantAddons-1.4.31.jar",
+    "sha256":  "76a19850ab77ea0484bc3193de25a13e4542bd59107440703afcaebb5c0d1fad",
+    "notes":  "Rare pickaxe inspect: hit a piece of cobblestone into space",
     "files":  {
                   "26.3":  {
-                               "url":  "https://github.com/davidradwan/giantaddons-releases/releases/download/v1.4.26/GiantAddons-1.4.26.jar",
-                               "sha256":  "e35ef0b7a52cfe7a408bf2fc01f548d01964ec14cda1fbb285cc2ea9275178e8"
+                               "url":  "https://github.com/davidradwan/giantaddons-releases/releases/download/v1.4.31/GiantAddons-1.4.31.jar",
+                               "sha256":  "76a19850ab77ea0484bc3193de25a13e4542bd59107440703afcaebb5c0d1fad"
                            },
                   "26.2":  {
-                               "url":  "https://github.com/davidradwan/giantaddons-releases/releases/download/v1.4.26/GiantAddons-mc26.2-1.4.26.jar",
-                               "sha256":  "70b8b3129676f844dfb96c0a418a04db2768e3ec9d7a159b8bf51dd78f97582d"
+                               "url":  "https://github.com/davidradwan/giantaddons-releases/releases/download/v1.4.31/GiantAddons-mc26.2-1.4.31.jar",
+                               "sha256":  "b8e0432f1cb80ee5d19d255eed6799225fb8aad1fb849559f98033e2c4dac8d0"
                            }
               }
 }
