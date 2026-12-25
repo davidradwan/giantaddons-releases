@@ -1,16 +1,16 @@
 {
-    "version":  "1.3.95",
-    "url":  "https://github.com/davidradwan/giantaddons-releases/releases/download/v1.3.95/GiantAddons-1.3.95.jar",
-    "sha256":  "c4b213617818bc42155c89c768f43b5b41cc2f4c76e1f04914ebb6ac4906870a",
-    "notes":  "New Crosshair module: draw your own crosshair, or import a Lunar code",
+    "version":  "1.4.0",
+    "url":  "https://github.com/davidradwan/giantaddons-releases/releases/download/v1.4.0/GiantAddons-1.4.0.jar",
+    "sha256":  "674db2ae21eb02800fdb76399f7babbdba627cd13ca7be56fc792e9b150b6340",
+    "notes":  "Bow inspect: press the inspect key with a bow in hand",
     "files":  {
                   "26.3":  {
-                               "url":  "https://github.com/davidradwan/giantaddons-releases/releases/download/v1.3.95/GiantAddons-1.3.95.jar",
-                               "sha256":  "c4b213617818bc42155c89c768f43b5b41cc2f4c76e1f04914ebb6ac4906870a"
+                               "url":  "https://github.com/davidradwan/giantaddons-releases/releases/download/v1.4.0/GiantAddons-1.4.0.jar",
+                               "sha256":  "674db2ae21eb02800fdb76399f7babbdba627cd13ca7be56fc792e9b150b6340"
                            },
                   "26.2":  {
-                               "url":  "https://github.com/davidradwan/giantaddons-releases/releases/download/v1.3.95/GiantAddons-mc26.2-1.3.95.jar",
-                               "sha256":  "94a6b938daecf409dee3cc3de760771b0e4ab3522c7e99cefb903bfa87fe5368"
+                               "url":  "https://github.com/davidradwan/giantaddons-releases/releases/download/v1.4.0/GiantAddons-mc26.2-1.4.0.jar",
+                               "sha256":  "3f920326c00f16a4c9a7997fb7acb1166264db0787808f87ce3f9f532bd26521"
                            }
               }
 }
