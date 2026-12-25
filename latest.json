@@ -1,16 +1,16 @@
 {
-    "version":  "1.4.22",
-    "url":  "https://github.com/davidradwan/giantaddons-releases/releases/download/v1.4.22/GiantAddons-1.4.22.jar",
-    "sha256":  "734036df284b3c4c1c67a57bef1ab4db02acdbd47646a8ca3c0ac966db04fe4e",
-    "notes":  "Rare sword inspect with a white shine, 1 in 100 or /gda inspect sword rare",
+    "version":  "1.4.26",
+    "url":  "https://github.com/davidradwan/giantaddons-releases/releases/download/v1.4.26/GiantAddons-1.4.26.jar",
+    "sha256":  "e35ef0b7a52cfe7a408bf2fc01f548d01964ec14cda1fbb285cc2ea9275178e8",
+    "notes":  "Pickaxe inspect: look at both sides, fling it up and catch it",
     "files":  {
                   "26.3":  {
-                               "url":  "https://github.com/davidradwan/giantaddons-releases/releases/download/v1.4.22/GiantAddons-1.4.22.jar",
-                               "sha256":  "734036df284b3c4c1c67a57bef1ab4db02acdbd47646a8ca3c0ac966db04fe4e"
+                               "url":  "https://github.com/davidradwan/giantaddons-releases/releases/download/v1.4.26/GiantAddons-1.4.26.jar",
+                               "sha256":  "e35ef0b7a52cfe7a408bf2fc01f548d01964ec14cda1fbb285cc2ea9275178e8"
                            },
                   "26.2":  {
-                               "url":  "https://github.com/davidradwan/giantaddons-releases/releases/download/v1.4.22/GiantAddons-mc26.2-1.4.22.jar",
-                               "sha256":  "5af42323324ba9cc52839be400e719335838ab901f0df854dbb50c0e656dd6b7"
+                               "url":  "https://github.com/davidradwan/giantaddons-releases/releases/download/v1.4.26/GiantAddons-mc26.2-1.4.26.jar",
+                               "sha256":  "70b8b3129676f844dfb96c0a418a04db2768e3ec9d7a159b8bf51dd78f97582d"
                            }
               }
 }
