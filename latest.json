@@ -1,16 +1,16 @@
 {
-    "version":  "1.4.17",
-    "url":  "https://github.com/davidradwan/giantaddons-releases/releases/download/v1.4.17/GiantAddons-1.4.17.jar",
-    "sha256":  "670e917499b26160dae1f59fef29797a1c5c0698b8ae866c53ad763a9f1ef6c0",
-    "notes":  "New hit marker with sound, red when you kill something. Switch and volume are on the Crosshair page.",
+    "version":  "1.4.22",
+    "url":  "https://github.com/davidradwan/giantaddons-releases/releases/download/v1.4.22/GiantAddons-1.4.22.jar",
+    "sha256":  "734036df284b3c4c1c67a57bef1ab4db02acdbd47646a8ca3c0ac966db04fe4e",
+    "notes":  "Rare sword inspect with a white shine, 1 in 100 or /gda inspect sword rare",
     "files":  {
                   "26.3":  {
-                               "url":  "https://github.com/davidradwan/giantaddons-releases/releases/download/v1.4.17/GiantAddons-1.4.17.jar",
-                               "sha256":  "670e917499b26160dae1f59fef29797a1c5c0698b8ae866c53ad763a9f1ef6c0"
+                               "url":  "https://github.com/davidradwan/giantaddons-releases/releases/download/v1.4.22/GiantAddons-1.4.22.jar",
+                               "sha256":  "734036df284b3c4c1c67a57bef1ab4db02acdbd47646a8ca3c0ac966db04fe4e"
                            },
                   "26.2":  {
-                               "url":  "https://github.com/davidradwan/giantaddons-releases/releases/download/v1.4.17/GiantAddons-mc26.2-1.4.17.jar",
-                               "sha256":  "5b71f5c846e764de54af30882e82491fcee1b46dbe61f4a16d4b444f85ff81e4"
+                               "url":  "https://github.com/davidradwan/giantaddons-releases/releases/download/v1.4.22/GiantAddons-mc26.2-1.4.22.jar",
+                               "sha256":  "5af42323324ba9cc52839be400e719335838ab901f0df854dbb50c0e656dd6b7"
                            }
               }
 }
