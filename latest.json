@@ -1,16 +1,16 @@
 {
-    "version":  "1.4.31",
-    "url":  "https://github.com/davidradwan/giantaddons-releases/releases/download/v1.4.31/GiantAddons-1.4.31.jar",
-    "sha256":  "76a19850ab77ea0484bc3193de25a13e4542bd59107440703afcaebb5c0d1fad",
-    "notes":  "Rare pickaxe inspect: hit a piece of cobblestone into space",
+    "version":  "1.4.38",
+    "url":  "https://github.com/davidradwan/giantaddons-releases/releases/download/v1.4.38/GiantAddons-1.4.38.jar",
+    "sha256":  "5ecdd732a2cf811c6f07d54ffe5049a035b779c62886a57dbb478004a082415f",
+    "notes":  "Infinileap inspect: throw and catch, and a rare one where it teleports away from you",
     "files":  {
                   "26.3":  {
-                               "url":  "https://github.com/davidradwan/giantaddons-releases/releases/download/v1.4.31/GiantAddons-1.4.31.jar",
-                               "sha256":  "76a19850ab77ea0484bc3193de25a13e4542bd59107440703afcaebb5c0d1fad"
+                               "url":  "https://github.com/davidradwan/giantaddons-releases/releases/download/v1.4.38/GiantAddons-1.4.38.jar",
+                               "sha256":  "5ecdd732a2cf811c6f07d54ffe5049a035b779c62886a57dbb478004a082415f"
                            },
                   "26.2":  {
-                               "url":  "https://github.com/davidradwan/giantaddons-releases/releases/download/v1.4.31/GiantAddons-mc26.2-1.4.31.jar",
-                               "sha256":  "b8e0432f1cb80ee5d19d255eed6799225fb8aad1fb849559f98033e2c4dac8d0"
+                               "url":  "https://github.com/davidradwan/giantaddons-releases/releases/download/v1.4.38/GiantAddons-mc26.2-1.4.38.jar",
+                               "sha256":  "ada57fd9c9bec2a1394fc5c328e66c9ffa28451a87136f6ff85ab2f1044fa617"
                            }
               }
 }
