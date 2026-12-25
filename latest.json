@@ -1,16 +1,16 @@
 {
-    "version":  "1.4.38",
-    "url":  "https://github.com/davidradwan/giantaddons-releases/releases/download/v1.4.38/GiantAddons-1.4.38.jar",
-    "sha256":  "5ecdd732a2cf811c6f07d54ffe5049a035b779c62886a57dbb478004a082415f",
-    "notes":  "Infinileap inspect: throw and catch, and a rare one where it teleports away from you",
+    "version":  "1.4.42",
+    "url":  "https://github.com/davidradwan/giantaddons-releases/releases/download/v1.4.42/GiantAddons-1.4.42.jar",
+    "sha256":  "dc9a9d3becd4da12831e1b52825829d874346e6e2cb7cb059ea8590209d2fad9",
+    "notes":  "Infinileap throw now looks and falls like a real one",
     "files":  {
                   "26.3":  {
-                               "url":  "https://github.com/davidradwan/giantaddons-releases/releases/download/v1.4.38/GiantAddons-1.4.38.jar",
-                               "sha256":  "5ecdd732a2cf811c6f07d54ffe5049a035b779c62886a57dbb478004a082415f"
+                               "url":  "https://github.com/davidradwan/giantaddons-releases/releases/download/v1.4.42/GiantAddons-1.4.42.jar",
+                               "sha256":  "dc9a9d3becd4da12831e1b52825829d874346e6e2cb7cb059ea8590209d2fad9"
                            },
                   "26.2":  {
-                               "url":  "https://github.com/davidradwan/giantaddons-releases/releases/download/v1.4.38/GiantAddons-mc26.2-1.4.38.jar",
-                               "sha256":  "ada57fd9c9bec2a1394fc5c328e66c9ffa28451a87136f6ff85ab2f1044fa617"
+                               "url":  "https://github.com/davidradwan/giantaddons-releases/releases/download/v1.4.42/GiantAddons-mc26.2-1.4.42.jar",
+                               "sha256":  "ade55131c828917aa81966fb30f8f1469ec1d8beba9ea8653bdac6f0c1f52d28"
                            }
               }
 }
