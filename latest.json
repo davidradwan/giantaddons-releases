@@ -1,16 +1,16 @@
 {
-    "version":  "1.4.52",
-    "url":  "https://github.com/davidradwan/giantaddons-releases/releases/download/v1.4.52/GiantAddons-1.4.52.jar",
-    "sha256":  "a210344a963047fdbb3ad458f2bb4bec5c8728e1c2c85c47be52b84f339bc14d",
-    "notes":  "Galaxy Mode removed, and a more realistic rare Infinileap inspect",
+    "version":  "1.4.62",
+    "url":  "https://github.com/davidradwan/giantaddons-releases/releases/download/v1.4.62/GiantAddons-1.4.62.jar",
+    "sha256":  "cefa43df5e4af9b393e248e87edea32826c87f2e909e59473990c7f8d0b5b1be",
+    "notes":  "Superboom TNT and Gyrokinetic Wand inspect animations, each with a rare one, and a smoother sword inspect",
     "files":  {
                   "26.3":  {
-                               "url":  "https://github.com/davidradwan/giantaddons-releases/releases/download/v1.4.52/GiantAddons-1.4.52.jar",
-                               "sha256":  "a210344a963047fdbb3ad458f2bb4bec5c8728e1c2c85c47be52b84f339bc14d"
+                               "url":  "https://github.com/davidradwan/giantaddons-releases/releases/download/v1.4.62/GiantAddons-1.4.62.jar",
+                               "sha256":  "cefa43df5e4af9b393e248e87edea32826c87f2e909e59473990c7f8d0b5b1be"
                            },
                   "26.2":  {
-                               "url":  "https://github.com/davidradwan/giantaddons-releases/releases/download/v1.4.52/GiantAddons-mc26.2-1.4.52.jar",
-                               "sha256":  "e22fd66491b5024f0ccc5efd879cec5d7c7185f6a8bffcf3c7f1a00224f05e24"
+                               "url":  "https://github.com/davidradwan/giantaddons-releases/releases/download/v1.4.62/GiantAddons-mc26.2-1.4.62.jar",
+                               "sha256":  "7a1cd3f3b41682b50ba0925b4034e4e38b7d6a2959de2fa3fb8101abecc34ae9"
                            }
               }
 }
