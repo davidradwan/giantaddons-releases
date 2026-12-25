@@ -1,16 +1,16 @@
 {
-    "version":  "1.4.0",
-    "url":  "https://github.com/davidradwan/giantaddons-releases/releases/download/v1.4.0/GiantAddons-1.4.0.jar",
-    "sha256":  "674db2ae21eb02800fdb76399f7babbdba627cd13ca7be56fc792e9b150b6340",
-    "notes":  "Bow inspect: press the inspect key with a bow in hand",
+    "version":  "1.4.5",
+    "url":  "https://github.com/davidradwan/giantaddons-releases/releases/download/v1.4.5/GiantAddons-1.4.5.jar",
+    "sha256":  "aefea49f813dfa819bc56bb310d396fb94aa94a7e348424cc6593a8dd8b7c4e1",
+    "notes":  "New bow inspect: flip and shoot, with a rare surprise. Choose it under Bow animation.",
     "files":  {
                   "26.3":  {
-                               "url":  "https://github.com/davidradwan/giantaddons-releases/releases/download/v1.4.0/GiantAddons-1.4.0.jar",
-                               "sha256":  "674db2ae21eb02800fdb76399f7babbdba627cd13ca7be56fc792e9b150b6340"
+                               "url":  "https://github.com/davidradwan/giantaddons-releases/releases/download/v1.4.5/GiantAddons-1.4.5.jar",
+                               "sha256":  "aefea49f813dfa819bc56bb310d396fb94aa94a7e348424cc6593a8dd8b7c4e1"
                            },
                   "26.2":  {
-                               "url":  "https://github.com/davidradwan/giantaddons-releases/releases/download/v1.4.0/GiantAddons-mc26.2-1.4.0.jar",
-                               "sha256":  "3f920326c00f16a4c9a7997fb7acb1166264db0787808f87ce3f9f532bd26521"
+                               "url":  "https://github.com/davidradwan/giantaddons-releases/releases/download/v1.4.5/GiantAddons-mc26.2-1.4.5.jar",
+                               "sha256":  "2461d9db45ea627e74da612794e49ae48199929365bfe8ea6640a9b9e9dcbf25"
                            }
               }
 }
