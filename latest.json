@@ -1,16 +1,16 @@
 {
-    "version":  "1.4.9",
-    "url":  "https://github.com/davidradwan/giantaddons-releases/releases/download/v1.4.9/GiantAddons-1.4.9.jar",
-    "sha256":  "d0924766ccbc57a9a64300a981aa0fd2dc38c4be3a4fbe0f57cda8b3307f9682",
-    "notes":  "The bow inspect command is now /gda inspect bow rare.",
+    "version":  "1.4.12",
+    "url":  "https://github.com/davidradwan/giantaddons-releases/releases/download/v1.4.12/GiantAddons-1.4.12.jar",
+    "sha256":  "ba5275dae77bd1dd79bca38020f1d489f5bff63747102b0ae1dae9f0d4478f66",
+    "notes":  "Rare bow inspect: the arrow sticks in your hand, and it bleeds.",
     "files":  {
                   "26.3":  {
-                               "url":  "https://github.com/davidradwan/giantaddons-releases/releases/download/v1.4.9/GiantAddons-1.4.9.jar",
-                               "sha256":  "d0924766ccbc57a9a64300a981aa0fd2dc38c4be3a4fbe0f57cda8b3307f9682"
+                               "url":  "https://github.com/davidradwan/giantaddons-releases/releases/download/v1.4.12/GiantAddons-1.4.12.jar",
+                               "sha256":  "ba5275dae77bd1dd79bca38020f1d489f5bff63747102b0ae1dae9f0d4478f66"
                            },
                   "26.2":  {
-                               "url":  "https://github.com/davidradwan/giantaddons-releases/releases/download/v1.4.9/GiantAddons-mc26.2-1.4.9.jar",
-                               "sha256":  "c214d3cfa0459a36d39189609f416eeac98a46a85222b202a708820307fe89c7"
+                               "url":  "https://github.com/davidradwan/giantaddons-releases/releases/download/v1.4.12/GiantAddons-mc26.2-1.4.12.jar",
+                               "sha256":  "5ef095d78194f0aeedcc08ebf8cb0288211e795ae99caa7a344e12e028d43fb2"
                            }
               }
 }
