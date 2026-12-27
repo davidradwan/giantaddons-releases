@@ -1,16 +1,16 @@
 {
-    "version":  "1.4.95",
-    "url":  "https://github.com/davidradwan/giantaddons-releases/releases/download/v1.4.95/GiantAddons-1.4.95.jar",
-    "sha256":  "19ef507c55faac632742ce094589906655839cbd9ed706f0d0a126ea2b300df3",
-    "notes":  "Much faster menu, a tree cut alert for foraging, and a switch to hide nametag backgrounds",
+    "version":  "1.4.99",
+    "url":  "https://github.com/davidradwan/giantaddons-releases/releases/download/v1.4.99/GiantAddons-1.4.99.jar",
+    "sha256":  "0eb5b501e67bc2b8002d2c89057b8c222a378c81e7e177ea3e4ed66756f8ae61",
+    "notes":  "Foraging made simple: a short text when your tree is done and you can walk away",
     "files":  {
                   "26.3":  {
-                               "url":  "https://github.com/davidradwan/giantaddons-releases/releases/download/v1.4.95/GiantAddons-1.4.95.jar",
-                               "sha256":  "19ef507c55faac632742ce094589906655839cbd9ed706f0d0a126ea2b300df3"
+                               "url":  "https://github.com/davidradwan/giantaddons-releases/releases/download/v1.4.99/GiantAddons-1.4.99.jar",
+                               "sha256":  "0eb5b501e67bc2b8002d2c89057b8c222a378c81e7e177ea3e4ed66756f8ae61"
                            },
                   "26.2":  {
-                               "url":  "https://github.com/davidradwan/giantaddons-releases/releases/download/v1.4.95/GiantAddons-mc26.2-1.4.95.jar",
-                               "sha256":  "653fffdb7b89a0f45672e2a413527a383df6823dd0329b80681b5207e178a141"
+                               "url":  "https://github.com/davidradwan/giantaddons-releases/releases/download/v1.4.99/GiantAddons-mc26.2-1.4.99.jar",
+                               "sha256":  "564e8e4f1e205b4cf9c0f4ec05e9c93a7b77442d5c40500602cf06825d9f7d3d"
                            }
               }
 }
