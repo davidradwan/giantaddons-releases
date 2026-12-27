@@ -1,16 +1,16 @@
 {
-    "version":  "1.4.80",
-    "url":  "https://github.com/davidradwan/giantaddons-releases/releases/download/v1.4.80/GiantAddons-1.4.80.jar",
-    "sha256":  "0a2a731cd1e0b329e7b8935a7e56707780bed3863eaadf0fe7b683c0aa922658",
-    "notes":  "Music player for Spotify and SoundCloud, and your own enchantment glint colour. Both are off until you switch them on.",
+    "version":  "1.4.95",
+    "url":  "https://github.com/davidradwan/giantaddons-releases/releases/download/v1.4.95/GiantAddons-1.4.95.jar",
+    "sha256":  "19ef507c55faac632742ce094589906655839cbd9ed706f0d0a126ea2b300df3",
+    "notes":  "Much faster menu, a tree cut alert for foraging, and a switch to hide nametag backgrounds",
     "files":  {
                   "26.3":  {
-                               "url":  "https://github.com/davidradwan/giantaddons-releases/releases/download/v1.4.80/GiantAddons-1.4.80.jar",
-                               "sha256":  "0a2a731cd1e0b329e7b8935a7e56707780bed3863eaadf0fe7b683c0aa922658"
+                               "url":  "https://github.com/davidradwan/giantaddons-releases/releases/download/v1.4.95/GiantAddons-1.4.95.jar",
+                               "sha256":  "19ef507c55faac632742ce094589906655839cbd9ed706f0d0a126ea2b300df3"
                            },
                   "26.2":  {
-                               "url":  "https://github.com/davidradwan/giantaddons-releases/releases/download/v1.4.80/GiantAddons-mc26.2-1.4.80.jar",
-                               "sha256":  "eb7b40b9760ceaa9cc7d78ae13aeb53a68cb6a753d068350a6a0f431afd83b38"
+                               "url":  "https://github.com/davidradwan/giantaddons-releases/releases/download/v1.4.95/GiantAddons-mc26.2-1.4.95.jar",
+                               "sha256":  "653fffdb7b89a0f45672e2a413527a383df6823dd0329b80681b5207e178a141"
                            }
               }
 }
