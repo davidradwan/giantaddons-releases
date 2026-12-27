@@ -1,16 +1,16 @@
 {
-    "version":  "1.4.65",
-    "url":  "https://github.com/davidradwan/giantaddons-releases/releases/download/v1.4.65/GiantAddons-1.4.65.jar",
-    "sha256":  "d487ca69c8d498c626e6af0b8a19c3f2d9cc11e1b04f95de475440788a612cee",
-    "notes":  "Friends can now see your head size too (needs both of you on this version, and a server update that follows).",
+    "version":  "1.4.80",
+    "url":  "https://github.com/davidradwan/giantaddons-releases/releases/download/v1.4.80/GiantAddons-1.4.80.jar",
+    "sha256":  "0a2a731cd1e0b329e7b8935a7e56707780bed3863eaadf0fe7b683c0aa922658",
+    "notes":  "Music player for Spotify and SoundCloud, and your own enchantment glint colour. Both are off until you switch them on.",
     "files":  {
                   "26.3":  {
-                               "url":  "https://github.com/davidradwan/giantaddons-releases/releases/download/v1.4.65/GiantAddons-1.4.65.jar",
-                               "sha256":  "d487ca69c8d498c626e6af0b8a19c3f2d9cc11e1b04f95de475440788a612cee"
+                               "url":  "https://github.com/davidradwan/giantaddons-releases/releases/download/v1.4.80/GiantAddons-1.4.80.jar",
+                               "sha256":  "0a2a731cd1e0b329e7b8935a7e56707780bed3863eaadf0fe7b683c0aa922658"
                            },
                   "26.2":  {
-                               "url":  "https://github.com/davidradwan/giantaddons-releases/releases/download/v1.4.65/GiantAddons-mc26.2-1.4.65.jar",
-                               "sha256":  "5f3484a451d9fae0f241b43aab39f692fe9a34fba15b45fe5b17b470a36a4df8"
+                               "url":  "https://github.com/davidradwan/giantaddons-releases/releases/download/v1.4.80/GiantAddons-mc26.2-1.4.80.jar",
+                               "sha256":  "eb7b40b9760ceaa9cc7d78ae13aeb53a68cb6a753d068350a6a0f431afd83b38"
                            }
               }
 }
