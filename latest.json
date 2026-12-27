@@ -1,16 +1,16 @@
 {
-    "version":  "1.4.99",
-    "url":  "https://github.com/davidradwan/giantaddons-releases/releases/download/v1.4.99/GiantAddons-1.4.99.jar",
-    "sha256":  "0eb5b501e67bc2b8002d2c89057b8c222a378c81e7e177ea3e4ed66756f8ae61",
-    "notes":  "Foraging made simple: a short text when your tree is done and you can walk away",
+    "version":  "1.5.4",
+    "url":  "https://github.com/davidradwan/giantaddons-releases/releases/download/v1.5.4/GiantAddons-1.5.4.jar",
+    "sha256":  "b785df980166c0c291f2ae3dbcc54046a25bd17dd2b0701fd0f1733652a0c5b9",
+    "notes":  "Foraging popup now comes early: when your sweep will take the rest of the tree",
     "files":  {
                   "26.3":  {
-                               "url":  "https://github.com/davidradwan/giantaddons-releases/releases/download/v1.4.99/GiantAddons-1.4.99.jar",
-                               "sha256":  "0eb5b501e67bc2b8002d2c89057b8c222a378c81e7e177ea3e4ed66756f8ae61"
+                               "url":  "https://github.com/davidradwan/giantaddons-releases/releases/download/v1.5.4/GiantAddons-1.5.4.jar",
+                               "sha256":  "b785df980166c0c291f2ae3dbcc54046a25bd17dd2b0701fd0f1733652a0c5b9"
                            },
                   "26.2":  {
-                               "url":  "https://github.com/davidradwan/giantaddons-releases/releases/download/v1.4.99/GiantAddons-mc26.2-1.4.99.jar",
-                               "sha256":  "564e8e4f1e205b4cf9c0f4ec05e9c93a7b77442d5c40500602cf06825d9f7d3d"
+                               "url":  "https://github.com/davidradwan/giantaddons-releases/releases/download/v1.5.4/GiantAddons-mc26.2-1.5.4.jar",
+                               "sha256":  "990deaff0ce660c501a6edcae9f380ac25aef10dd7ce913abd9f3182fbcc7747"
                            }
               }
 }
