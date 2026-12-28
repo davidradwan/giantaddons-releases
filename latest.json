@@ -1,16 +1,16 @@
 {
-    "version":  "1.5.8",
-    "url":  "https://github.com/davidradwan/giantaddons-releases/releases/download/v1.5.8/GiantAddons-1.5.8.jar",
-    "sha256":  "7eee7f1d6e31da1e15bdaf8550c0138c916ce25c3cccd7f2707e170b3b0bee74",
-    "notes":  "New Mining module: chest loot on one line, or hidden",
+    "version":  "1.5.14",
+    "url":  "https://github.com/davidradwan/giantaddons-releases/releases/download/v1.5.14/GiantAddons-1.5.14.jar",
+    "sha256":  "6695790ed771b3aaae791d80f8c2f24f08a8de0ad337e6323361c11b018a477d",
+    "notes":  "Walk away popup learns from one-hit trees, smoother sword block without right click swings",
     "files":  {
                   "26.3":  {
-                               "url":  "https://github.com/davidradwan/giantaddons-releases/releases/download/v1.5.8/GiantAddons-1.5.8.jar",
-                               "sha256":  "7eee7f1d6e31da1e15bdaf8550c0138c916ce25c3cccd7f2707e170b3b0bee74"
+                               "url":  "https://github.com/davidradwan/giantaddons-releases/releases/download/v1.5.14/GiantAddons-1.5.14.jar",
+                               "sha256":  "6695790ed771b3aaae791d80f8c2f24f08a8de0ad337e6323361c11b018a477d"
                            },
                   "26.2":  {
-                               "url":  "https://github.com/davidradwan/giantaddons-releases/releases/download/v1.5.8/GiantAddons-mc26.2-1.5.8.jar",
-                               "sha256":  "6bab49147f722e0c0fd603e277d7ac019e3627b6bdcf779ca4f441f034db0882"
+                               "url":  "https://github.com/davidradwan/giantaddons-releases/releases/download/v1.5.14/GiantAddons-mc26.2-1.5.14.jar",
+                               "sha256":  "581f48d9b094ec33464b020dc2b91a1dd9c3073af6cfa878f12cc84eb8af554e"
                            }
               }
 }
