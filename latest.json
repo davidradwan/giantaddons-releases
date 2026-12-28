@@ -1,16 +1,16 @@
 {
-    "version":  "1.5.14",
-    "url":  "https://github.com/davidradwan/giantaddons-releases/releases/download/v1.5.14/GiantAddons-1.5.14.jar",
-    "sha256":  "6695790ed771b3aaae791d80f8c2f24f08a8de0ad337e6323361c11b018a477d",
-    "notes":  "Walk away popup learns from one-hit trees, smoother sword block without right click swings",
+    "version":  "1.5.19",
+    "url":  "https://github.com/davidradwan/giantaddons-releases/releases/download/v1.5.19/GiantAddons-1.5.19.jar",
+    "sha256":  "2f68fa491a629ca303ad07748e4df382a1153bf89403db0ff83d56533dd105af",
+    "notes":  "New Cosmetics folder with the crosshair in it, and a path in the top bar",
     "files":  {
                   "26.3":  {
-                               "url":  "https://github.com/davidradwan/giantaddons-releases/releases/download/v1.5.14/GiantAddons-1.5.14.jar",
-                               "sha256":  "6695790ed771b3aaae791d80f8c2f24f08a8de0ad337e6323361c11b018a477d"
+                               "url":  "https://github.com/davidradwan/giantaddons-releases/releases/download/v1.5.19/GiantAddons-1.5.19.jar",
+                               "sha256":  "2f68fa491a629ca303ad07748e4df382a1153bf89403db0ff83d56533dd105af"
                            },
                   "26.2":  {
-                               "url":  "https://github.com/davidradwan/giantaddons-releases/releases/download/v1.5.14/GiantAddons-mc26.2-1.5.14.jar",
-                               "sha256":  "581f48d9b094ec33464b020dc2b91a1dd9c3073af6cfa878f12cc84eb8af554e"
+                               "url":  "https://github.com/davidradwan/giantaddons-releases/releases/download/v1.5.19/GiantAddons-mc26.2-1.5.19.jar",
+                               "sha256":  "52571cf47e9ab3f139afa275506d00232a515f596875b45828c03834e62c2f20"
                            }
               }
 }
