@@ -1,16 +1,16 @@
 {
-    "version":  "1.5.29",
-    "url":  "https://github.com/davidradwan/giantaddons-releases/releases/download/v1.5.29/GiantAddons-1.5.29.jar",
-    "sha256":  "38af52096fb18ad01dba9e6e9e89b1a07cb1ad04dacce3b56b5b7660d73837cf",
-    "notes":  "New cosmetics, only on your screen: gold halo, angel wings, walking trails and kill effects with sounds",
+    "version":  "1.5.32",
+    "url":  "https://github.com/davidradwan/giantaddons-releases/releases/download/v1.5.32/GiantAddons-1.5.32.jar",
+    "sha256":  "a9ba63e3217842c466c1dc28268863cdfaae10e08e3e8e3b6dd19776b163cccb",
+    "notes":  "The halo now looks like the one from Rocket League",
     "files":  {
                   "26.3":  {
-                               "url":  "https://github.com/davidradwan/giantaddons-releases/releases/download/v1.5.29/GiantAddons-1.5.29.jar",
-                               "sha256":  "38af52096fb18ad01dba9e6e9e89b1a07cb1ad04dacce3b56b5b7660d73837cf"
+                               "url":  "https://github.com/davidradwan/giantaddons-releases/releases/download/v1.5.32/GiantAddons-1.5.32.jar",
+                               "sha256":  "a9ba63e3217842c466c1dc28268863cdfaae10e08e3e8e3b6dd19776b163cccb"
                            },
                   "26.2":  {
-                               "url":  "https://github.com/davidradwan/giantaddons-releases/releases/download/v1.5.29/GiantAddons-mc26.2-1.5.29.jar",
-                               "sha256":  "abde02657dabf1fd051d1cf01061361943670b33a43d3094e68c6f379f824195"
+                               "url":  "https://github.com/davidradwan/giantaddons-releases/releases/download/v1.5.32/GiantAddons-mc26.2-1.5.32.jar",
+                               "sha256":  "08dcc1a6b08a4c1e4047bbf4caf899cf614d7445094bfdaf44a4f8317dc86808"
                            }
               }
 }
