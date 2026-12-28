@@ -1,16 +1,16 @@
 {
-    "version":  "1.5.53",
-    "url":  "https://github.com/davidradwan/giantaddons-releases/releases/download/v1.5.53/GiantAddons-1.5.53.jar",
-    "sha256":  "6b84155b066437ed072cade236fa27873d71256a1130981e18bcd9443c030139",
-    "notes":  "Kill Effects: Confetti and Soul are removed, the Shockwave stays",
+    "version":  "1.5.58",
+    "url":  "https://github.com/davidradwan/giantaddons-releases/releases/download/v1.5.58/GiantAddons-1.5.58.jar",
+    "sha256":  "092d8fc5bf9e9df02e4af79cfb1e34eecd0b86241cf4f731261f651606c9207d",
+    "notes":  "New kill effects: what you kill shatters into crystal, glass, ice or obsidian",
     "files":  {
                   "26.3":  {
-                               "url":  "https://github.com/davidradwan/giantaddons-releases/releases/download/v1.5.53/GiantAddons-1.5.53.jar",
-                               "sha256":  "6b84155b066437ed072cade236fa27873d71256a1130981e18bcd9443c030139"
+                               "url":  "https://github.com/davidradwan/giantaddons-releases/releases/download/v1.5.58/GiantAddons-1.5.58.jar",
+                               "sha256":  "092d8fc5bf9e9df02e4af79cfb1e34eecd0b86241cf4f731261f651606c9207d"
                            },
                   "26.2":  {
-                               "url":  "https://github.com/davidradwan/giantaddons-releases/releases/download/v1.5.53/GiantAddons-mc26.2-1.5.53.jar",
-                               "sha256":  "9dbb5126b3ffcf98eb8ef9dcceced3a1074a55f5c49b1368f0cb99f98e6fd358"
+                               "url":  "https://github.com/davidradwan/giantaddons-releases/releases/download/v1.5.58/GiantAddons-mc26.2-1.5.58.jar",
+                               "sha256":  "a4562b5278a48fb13ce70975dd7c70859548b947fba06f6c94335f7b703fc40d"
                            }
               }
 }
