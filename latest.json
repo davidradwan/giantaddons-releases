@@ -1,16 +1,16 @@
 {
-    "version":  "1.5.45",
-    "url":  "https://github.com/davidradwan/giantaddons-releases/releases/download/v1.5.45/GiantAddons-1.5.45.jar",
-    "sha256":  "a78c15d30e54e45f96ff436ad6d987f35e38cc4a51d9262e1e5dfd1e90afd282",
-    "notes":  "15 new wings to choose from, Icarus included, and Headless: a flame in any colour instead of your head",
+    "version":  "1.5.50",
+    "url":  "https://github.com/davidradwan/giantaddons-releases/releases/download/v1.5.50/GiantAddons-1.5.50.jar",
+    "sha256":  "e21fb61a2b0b6186353d9b223ccb8ed154f2013e957b026c7ffe192e71c02779",
+    "notes":  "The eight other wings look much better: Demonic, Double Demonic, Dragon, Ender, Undead, Gothic, Warden and Mech",
     "files":  {
                   "26.3":  {
-                               "url":  "https://github.com/davidradwan/giantaddons-releases/releases/download/v1.5.45/GiantAddons-1.5.45.jar",
-                               "sha256":  "a78c15d30e54e45f96ff436ad6d987f35e38cc4a51d9262e1e5dfd1e90afd282"
+                               "url":  "https://github.com/davidradwan/giantaddons-releases/releases/download/v1.5.50/GiantAddons-1.5.50.jar",
+                               "sha256":  "e21fb61a2b0b6186353d9b223ccb8ed154f2013e957b026c7ffe192e71c02779"
                            },
                   "26.2":  {
-                               "url":  "https://github.com/davidradwan/giantaddons-releases/releases/download/v1.5.45/GiantAddons-mc26.2-1.5.45.jar",
-                               "sha256":  "260e48768f88194b6262a0f5d2c7e2a5de309d3c286f22a3b96680bbd4d366e9"
+                               "url":  "https://github.com/davidradwan/giantaddons-releases/releases/download/v1.5.50/GiantAddons-mc26.2-1.5.50.jar",
+                               "sha256":  "ec5a5db2dd2629231c3bbec01e518e4c7c2b2aa51bf56916b72f18f380c4984a"
                            }
               }
 }
