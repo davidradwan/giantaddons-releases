@@ -1,16 +1,16 @@
 {
-    "version":  "1.5.35",
-    "url":  "https://github.com/davidradwan/giantaddons-releases/releases/download/v1.5.35/GiantAddons-1.5.35.jar",
-    "sha256":  "241f550a23ec5e693325ac8cd36d4a57c5020dbb7803f9c121d96c7a517d6729",
-    "notes":  "The halo now glows and hovers",
+    "version":  "1.5.45",
+    "url":  "https://github.com/davidradwan/giantaddons-releases/releases/download/v1.5.45/GiantAddons-1.5.45.jar",
+    "sha256":  "a78c15d30e54e45f96ff436ad6d987f35e38cc4a51d9262e1e5dfd1e90afd282",
+    "notes":  "15 new wings to choose from, Icarus included, and Headless: a flame in any colour instead of your head",
     "files":  {
                   "26.3":  {
-                               "url":  "https://github.com/davidradwan/giantaddons-releases/releases/download/v1.5.35/GiantAddons-1.5.35.jar",
-                               "sha256":  "241f550a23ec5e693325ac8cd36d4a57c5020dbb7803f9c121d96c7a517d6729"
+                               "url":  "https://github.com/davidradwan/giantaddons-releases/releases/download/v1.5.45/GiantAddons-1.5.45.jar",
+                               "sha256":  "a78c15d30e54e45f96ff436ad6d987f35e38cc4a51d9262e1e5dfd1e90afd282"
                            },
                   "26.2":  {
-                               "url":  "https://github.com/davidradwan/giantaddons-releases/releases/download/v1.5.35/GiantAddons-mc26.2-1.5.35.jar",
-                               "sha256":  "35b9c6f4469aff7b7650b3930f1cfe71fd68381309ef6c4a964704e3e121fd7c"
+                               "url":  "https://github.com/davidradwan/giantaddons-releases/releases/download/v1.5.45/GiantAddons-mc26.2-1.5.45.jar",
+                               "sha256":  "260e48768f88194b6262a0f5d2c7e2a5de309d3c286f22a3b96680bbd4d366e9"
                            }
               }
 }
