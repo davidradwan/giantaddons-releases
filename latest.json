@@ -1,16 +1,16 @@
 {
-    "version":  "1.5.52",
-    "url":  "https://github.com/davidradwan/giantaddons-releases/releases/download/v1.5.52/GiantAddons-1.5.52.jar",
-    "sha256":  "d92343fbfaf1cd9de21192e1ff7a5c10b2fe4c358940e9378575eca6faf5032e",
-    "notes":  "The halo and the Headless flame now have bloom: a big soft light round them",
+    "version":  "1.5.53",
+    "url":  "https://github.com/davidradwan/giantaddons-releases/releases/download/v1.5.53/GiantAddons-1.5.53.jar",
+    "sha256":  "6b84155b066437ed072cade236fa27873d71256a1130981e18bcd9443c030139",
+    "notes":  "Kill Effects: Confetti and Soul are removed, the Shockwave stays",
     "files":  {
                   "26.3":  {
-                               "url":  "https://github.com/davidradwan/giantaddons-releases/releases/download/v1.5.52/GiantAddons-1.5.52.jar",
-                               "sha256":  "d92343fbfaf1cd9de21192e1ff7a5c10b2fe4c358940e9378575eca6faf5032e"
+                               "url":  "https://github.com/davidradwan/giantaddons-releases/releases/download/v1.5.53/GiantAddons-1.5.53.jar",
+                               "sha256":  "6b84155b066437ed072cade236fa27873d71256a1130981e18bcd9443c030139"
                            },
                   "26.2":  {
-                               "url":  "https://github.com/davidradwan/giantaddons-releases/releases/download/v1.5.52/GiantAddons-mc26.2-1.5.52.jar",
-                               "sha256":  "50d8b2199e0cf6ded3aa8c73b0f9ced9776be3898abffebb094549360eb216c0"
+                               "url":  "https://github.com/davidradwan/giantaddons-releases/releases/download/v1.5.53/GiantAddons-mc26.2-1.5.53.jar",
+                               "sha256":  "9dbb5126b3ffcf98eb8ef9dcceced3a1074a55f5c49b1368f0cb99f98e6fd358"
                            }
               }
 }
