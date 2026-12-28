@@ -1,16 +1,16 @@
 {
-    "version":  "1.5.58",
-    "url":  "https://github.com/davidradwan/giantaddons-releases/releases/download/v1.5.58/GiantAddons-1.5.58.jar",
-    "sha256":  "092d8fc5bf9e9df02e4af79cfb1e34eecd0b86241cf4f731261f651606c9207d",
-    "notes":  "New kill effects: what you kill shatters into crystal, glass, ice or obsidian",
+    "version":  "1.5.61",
+    "url":  "https://github.com/davidradwan/giantaddons-releases/releases/download/v1.5.61/GiantAddons-1.5.61.jar",
+    "sha256":  "f1daa5be920d83fa4b049e3e7e4324f4ee4683ff1d2d1824e612d1de31b8c411",
+    "notes":  "Hit marker and kill effects now work with SkyBlock bows like the Terminator and with abilities",
     "files":  {
                   "26.3":  {
-                               "url":  "https://github.com/davidradwan/giantaddons-releases/releases/download/v1.5.58/GiantAddons-1.5.58.jar",
-                               "sha256":  "092d8fc5bf9e9df02e4af79cfb1e34eecd0b86241cf4f731261f651606c9207d"
+                               "url":  "https://github.com/davidradwan/giantaddons-releases/releases/download/v1.5.61/GiantAddons-1.5.61.jar",
+                               "sha256":  "f1daa5be920d83fa4b049e3e7e4324f4ee4683ff1d2d1824e612d1de31b8c411"
                            },
                   "26.2":  {
-                               "url":  "https://github.com/davidradwan/giantaddons-releases/releases/download/v1.5.58/GiantAddons-mc26.2-1.5.58.jar",
-                               "sha256":  "a4562b5278a48fb13ce70975dd7c70859548b947fba06f6c94335f7b703fc40d"
+                               "url":  "https://github.com/davidradwan/giantaddons-releases/releases/download/v1.5.61/GiantAddons-mc26.2-1.5.61.jar",
+                               "sha256":  "87d156941e47b103244e160295187ac19f73892a0ab9f1e086aad49aa051867c"
                            }
               }
 }
