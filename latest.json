@@ -1,16 +1,16 @@
 {
-    "version":  "1.5.61",
-    "url":  "https://github.com/davidradwan/giantaddons-releases/releases/download/v1.5.61/GiantAddons-1.5.61.jar",
-    "sha256":  "f1daa5be920d83fa4b049e3e7e4324f4ee4683ff1d2d1824e612d1de31b8c411",
-    "notes":  "Hit marker and kill effects now work with SkyBlock bows like the Terminator and with abilities",
+    "version":  "1.5.64",
+    "url":  "https://github.com/davidradwan/giantaddons-releases/releases/download/v1.5.64/GiantAddons-1.5.64.jar",
+    "sha256":  "6065e22179f36084809c4bfc1c757ac52635445740a2709d807eeec4a6527560",
+    "notes":  "New Sounds module: turn off the bow hit sound",
     "files":  {
                   "26.3":  {
-                               "url":  "https://github.com/davidradwan/giantaddons-releases/releases/download/v1.5.61/GiantAddons-1.5.61.jar",
-                               "sha256":  "f1daa5be920d83fa4b049e3e7e4324f4ee4683ff1d2d1824e612d1de31b8c411"
+                               "url":  "https://github.com/davidradwan/giantaddons-releases/releases/download/v1.5.64/GiantAddons-1.5.64.jar",
+                               "sha256":  "6065e22179f36084809c4bfc1c757ac52635445740a2709d807eeec4a6527560"
                            },
                   "26.2":  {
-                               "url":  "https://github.com/davidradwan/giantaddons-releases/releases/download/v1.5.61/GiantAddons-mc26.2-1.5.61.jar",
-                               "sha256":  "87d156941e47b103244e160295187ac19f73892a0ab9f1e086aad49aa051867c"
+                               "url":  "https://github.com/davidradwan/giantaddons-releases/releases/download/v1.5.64/GiantAddons-mc26.2-1.5.64.jar",
+                               "sha256":  "aed232ee1e179e8fba05e82f889f8cee6711270d28c76c94ff39ed4190a4940e"
                            }
               }
 }
