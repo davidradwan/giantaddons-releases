@@ -1,16 +1,16 @@
 {
-    "version":  "1.5.4",
-    "url":  "https://github.com/davidradwan/giantaddons-releases/releases/download/v1.5.4/GiantAddons-1.5.4.jar",
-    "sha256":  "b785df980166c0c291f2ae3dbcc54046a25bd17dd2b0701fd0f1733652a0c5b9",
-    "notes":  "Foraging popup now comes early: when your sweep will take the rest of the tree",
+    "version":  "1.5.8",
+    "url":  "https://github.com/davidradwan/giantaddons-releases/releases/download/v1.5.8/GiantAddons-1.5.8.jar",
+    "sha256":  "7eee7f1d6e31da1e15bdaf8550c0138c916ce25c3cccd7f2707e170b3b0bee74",
+    "notes":  "New Mining module: chest loot on one line, or hidden",
     "files":  {
                   "26.3":  {
-                               "url":  "https://github.com/davidradwan/giantaddons-releases/releases/download/v1.5.4/GiantAddons-1.5.4.jar",
-                               "sha256":  "b785df980166c0c291f2ae3dbcc54046a25bd17dd2b0701fd0f1733652a0c5b9"
+                               "url":  "https://github.com/davidradwan/giantaddons-releases/releases/download/v1.5.8/GiantAddons-1.5.8.jar",
+                               "sha256":  "7eee7f1d6e31da1e15bdaf8550c0138c916ce25c3cccd7f2707e170b3b0bee74"
                            },
                   "26.2":  {
-                               "url":  "https://github.com/davidradwan/giantaddons-releases/releases/download/v1.5.4/GiantAddons-mc26.2-1.5.4.jar",
-                               "sha256":  "990deaff0ce660c501a6edcae9f380ac25aef10dd7ce913abd9f3182fbcc7747"
+                               "url":  "https://github.com/davidradwan/giantaddons-releases/releases/download/v1.5.8/GiantAddons-mc26.2-1.5.8.jar",
+                               "sha256":  "6bab49147f722e0c0fd603e277d7ac019e3627b6bdcf779ca4f441f034db0882"
                            }
               }
 }
