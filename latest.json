@@ -1,16 +1,16 @@
 {
-    "version":  "1.5.32",
-    "url":  "https://github.com/davidradwan/giantaddons-releases/releases/download/v1.5.32/GiantAddons-1.5.32.jar",
-    "sha256":  "a9ba63e3217842c466c1dc28268863cdfaae10e08e3e8e3b6dd19776b163cccb",
-    "notes":  "The halo now looks like the one from Rocket League",
+    "version":  "1.5.35",
+    "url":  "https://github.com/davidradwan/giantaddons-releases/releases/download/v1.5.35/GiantAddons-1.5.35.jar",
+    "sha256":  "241f550a23ec5e693325ac8cd36d4a57c5020dbb7803f9c121d96c7a517d6729",
+    "notes":  "The halo now glows and hovers",
     "files":  {
                   "26.3":  {
-                               "url":  "https://github.com/davidradwan/giantaddons-releases/releases/download/v1.5.32/GiantAddons-1.5.32.jar",
-                               "sha256":  "a9ba63e3217842c466c1dc28268863cdfaae10e08e3e8e3b6dd19776b163cccb"
+                               "url":  "https://github.com/davidradwan/giantaddons-releases/releases/download/v1.5.35/GiantAddons-1.5.35.jar",
+                               "sha256":  "241f550a23ec5e693325ac8cd36d4a57c5020dbb7803f9c121d96c7a517d6729"
                            },
                   "26.2":  {
-                               "url":  "https://github.com/davidradwan/giantaddons-releases/releases/download/v1.5.32/GiantAddons-mc26.2-1.5.32.jar",
-                               "sha256":  "08dcc1a6b08a4c1e4047bbf4caf899cf614d7445094bfdaf44a4f8317dc86808"
+                               "url":  "https://github.com/davidradwan/giantaddons-releases/releases/download/v1.5.35/GiantAddons-mc26.2-1.5.35.jar",
+                               "sha256":  "35b9c6f4469aff7b7650b3930f1cfe71fd68381309ef6c4a964704e3e121fd7c"
                            }
               }
 }
