@@ -1,16 +1,16 @@
 {
-    "version":  "1.5.50",
-    "url":  "https://github.com/davidradwan/giantaddons-releases/releases/download/v1.5.50/GiantAddons-1.5.50.jar",
-    "sha256":  "e21fb61a2b0b6186353d9b223ccb8ed154f2013e957b026c7ffe192e71c02779",
-    "notes":  "The eight other wings look much better: Demonic, Double Demonic, Dragon, Ender, Undead, Gothic, Warden and Mech",
+    "version":  "1.5.52",
+    "url":  "https://github.com/davidradwan/giantaddons-releases/releases/download/v1.5.52/GiantAddons-1.5.52.jar",
+    "sha256":  "d92343fbfaf1cd9de21192e1ff7a5c10b2fe4c358940e9378575eca6faf5032e",
+    "notes":  "The halo and the Headless flame now have bloom: a big soft light round them",
     "files":  {
                   "26.3":  {
-                               "url":  "https://github.com/davidradwan/giantaddons-releases/releases/download/v1.5.50/GiantAddons-1.5.50.jar",
-                               "sha256":  "e21fb61a2b0b6186353d9b223ccb8ed154f2013e957b026c7ffe192e71c02779"
+                               "url":  "https://github.com/davidradwan/giantaddons-releases/releases/download/v1.5.52/GiantAddons-1.5.52.jar",
+                               "sha256":  "d92343fbfaf1cd9de21192e1ff7a5c10b2fe4c358940e9378575eca6faf5032e"
                            },
                   "26.2":  {
-                               "url":  "https://github.com/davidradwan/giantaddons-releases/releases/download/v1.5.50/GiantAddons-mc26.2-1.5.50.jar",
-                               "sha256":  "ec5a5db2dd2629231c3bbec01e518e4c7c2b2aa51bf56916b72f18f380c4984a"
+                               "url":  "https://github.com/davidradwan/giantaddons-releases/releases/download/v1.5.52/GiantAddons-mc26.2-1.5.52.jar",
+                               "sha256":  "50d8b2199e0cf6ded3aa8c73b0f9ced9776be3898abffebb094549360eb216c0"
                            }
               }
 }
