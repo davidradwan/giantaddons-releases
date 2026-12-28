@@ -1,16 +1,16 @@
 {
-    "version":  "1.5.19",
-    "url":  "https://github.com/davidradwan/giantaddons-releases/releases/download/v1.5.19/GiantAddons-1.5.19.jar",
-    "sha256":  "2f68fa491a629ca303ad07748e4df382a1153bf89403db0ff83d56533dd105af",
-    "notes":  "New Cosmetics folder with the crosshair in it, and a path in the top bar",
+    "version":  "1.5.29",
+    "url":  "https://github.com/davidradwan/giantaddons-releases/releases/download/v1.5.29/GiantAddons-1.5.29.jar",
+    "sha256":  "38af52096fb18ad01dba9e6e9e89b1a07cb1ad04dacce3b56b5b7660d73837cf",
+    "notes":  "New cosmetics, only on your screen: gold halo, angel wings, walking trails and kill effects with sounds",
     "files":  {
                   "26.3":  {
-                               "url":  "https://github.com/davidradwan/giantaddons-releases/releases/download/v1.5.19/GiantAddons-1.5.19.jar",
-                               "sha256":  "2f68fa491a629ca303ad07748e4df382a1153bf89403db0ff83d56533dd105af"
+                               "url":  "https://github.com/davidradwan/giantaddons-releases/releases/download/v1.5.29/GiantAddons-1.5.29.jar",
+                               "sha256":  "38af52096fb18ad01dba9e6e9e89b1a07cb1ad04dacce3b56b5b7660d73837cf"
                            },
                   "26.2":  {
-                               "url":  "https://github.com/davidradwan/giantaddons-releases/releases/download/v1.5.19/GiantAddons-mc26.2-1.5.19.jar",
-                               "sha256":  "52571cf47e9ab3f139afa275506d00232a515f596875b45828c03834e62c2f20"
+                               "url":  "https://github.com/davidradwan/giantaddons-releases/releases/download/v1.5.29/GiantAddons-mc26.2-1.5.29.jar",
+                               "sha256":  "abde02657dabf1fd051d1cf01061361943670b33a43d3094e68c6f379f824195"
                            }
               }
 }
