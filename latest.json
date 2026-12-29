@@ -1,16 +1,16 @@
 {
-    "version":  "1.5.72",
-    "url":  "https://github.com/davidradwan/giantaddons-releases/releases/download/v1.5.72/GiantAddons-1.5.72.jar",
-    "sha256":  "967cc9157a2ffe00a5f644081636188cff268ddf880232ddcada622bd19b85d2",
-    "notes":  "Mining tracker counts Golemforge copper, Pure ores get the respawn tint, and ores show as their smelted block",
+    "version":  "1.5.74",
+    "url":  "https://github.com/davidradwan/giantaddons-releases/releases/download/v1.5.74/GiantAddons-1.5.74.jar",
+    "sha256":  "56d72f590fd3cba2bf5ecf987999b9b077a87e306de507be6d98f13e9c7a2cc4",
+    "notes":  "/gda hud moves and resizes everything on screen; clock, FPS and ping widgets now work; new mining tracker layouts",
     "files":  {
                   "26.3":  {
-                               "url":  "https://github.com/davidradwan/giantaddons-releases/releases/download/v1.5.72/GiantAddons-1.5.72.jar",
-                               "sha256":  "967cc9157a2ffe00a5f644081636188cff268ddf880232ddcada622bd19b85d2"
+                               "url":  "https://github.com/davidradwan/giantaddons-releases/releases/download/v1.5.74/GiantAddons-1.5.74.jar",
+                               "sha256":  "56d72f590fd3cba2bf5ecf987999b9b077a87e306de507be6d98f13e9c7a2cc4"
                            },
                   "26.2":  {
-                               "url":  "https://github.com/davidradwan/giantaddons-releases/releases/download/v1.5.72/GiantAddons-mc26.2-1.5.72.jar",
-                               "sha256":  "91a2af60471d2b2ceff8bdbb508b3c5d0b65b643e90e8e2bbd1fcce9ee3ef58d"
+                               "url":  "https://github.com/davidradwan/giantaddons-releases/releases/download/v1.5.74/GiantAddons-mc26.2-1.5.74.jar",
+                               "sha256":  "3fb9e291e75ef76981884491061a746073dd886f25669af7b5df60fa0d30926d"
                            }
               }
 }
