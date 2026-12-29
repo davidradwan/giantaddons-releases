@@ -1,16 +1,16 @@
 {
-    "version":  "1.5.69",
-    "url":  "https://github.com/davidradwan/giantaddons-releases/releases/download/v1.5.69/GiantAddons-1.5.69.jar",
-    "sha256":  "d6617d3fd1f0fccc592d845911ec1b30c13e1357c269ff698b50e51d9e74f1e9",
-    "notes":  "Kill effects: big packs are one big blast, much better FPS, with Low, Medium and High",
+    "version":  "1.5.70",
+    "url":  "https://github.com/davidradwan/giantaddons-releases/releases/download/v1.5.70/GiantAddons-1.5.70.jar",
+    "sha256":  "f80c53c9fa908270035cef3effcabb815171b70d1652f75c53c30f3a7ff24436",
+    "notes":  "Mining profit tracker, ore respawn tint, and the chest line shows just your gemstone powder",
     "files":  {
                   "26.3":  {
-                               "url":  "https://github.com/davidradwan/giantaddons-releases/releases/download/v1.5.69/GiantAddons-1.5.69.jar",
-                               "sha256":  "d6617d3fd1f0fccc592d845911ec1b30c13e1357c269ff698b50e51d9e74f1e9"
+                               "url":  "https://github.com/davidradwan/giantaddons-releases/releases/download/v1.5.70/GiantAddons-1.5.70.jar",
+                               "sha256":  "f80c53c9fa908270035cef3effcabb815171b70d1652f75c53c30f3a7ff24436"
                            },
                   "26.2":  {
-                               "url":  "https://github.com/davidradwan/giantaddons-releases/releases/download/v1.5.69/GiantAddons-mc26.2-1.5.69.jar",
-                               "sha256":  "d659de2d427e7168c33f8c20057a545032ce40086130e7cdd18cf7f46ca2c051"
+                               "url":  "https://github.com/davidradwan/giantaddons-releases/releases/download/v1.5.70/GiantAddons-mc26.2-1.5.70.jar",
+                               "sha256":  "52b66dcb2e865f25ac960fd790a3b20dc9381f8b4d2d75719f042318d9e954fb"
                            }
               }
 }
