@@ -1,16 +1,16 @@
 {
-    "version":  "1.5.74",
-    "url":  "https://github.com/davidradwan/giantaddons-releases/releases/download/v1.5.74/GiantAddons-1.5.74.jar",
-    "sha256":  "56d72f590fd3cba2bf5ecf987999b9b077a87e306de507be6d98f13e9c7a2cc4",
-    "notes":  "/gda hud moves and resizes everything on screen; clock, FPS and ping widgets now work; new mining tracker layouts",
+    "version":  "1.5.79",
+    "url":  "https://github.com/davidradwan/giantaddons-releases/releases/download/v1.5.79/GiantAddons-1.5.79.jar",
+    "sha256":  "4d0fec64de86be4b2828ae28f3b05641dcb3ae6a5e851472248bba8bd4f02b1f",
+    "notes":  "New: Chat Commands for party chat (!cncbunni, !furry, !tibvssyams, !giantsswordyams). Off until you switch it on.",
     "files":  {
                   "26.3":  {
-                               "url":  "https://github.com/davidradwan/giantaddons-releases/releases/download/v1.5.74/GiantAddons-1.5.74.jar",
-                               "sha256":  "56d72f590fd3cba2bf5ecf987999b9b077a87e306de507be6d98f13e9c7a2cc4"
+                               "url":  "https://github.com/davidradwan/giantaddons-releases/releases/download/v1.5.79/GiantAddons-1.5.79.jar",
+                               "sha256":  "4d0fec64de86be4b2828ae28f3b05641dcb3ae6a5e851472248bba8bd4f02b1f"
                            },
                   "26.2":  {
-                               "url":  "https://github.com/davidradwan/giantaddons-releases/releases/download/v1.5.74/GiantAddons-mc26.2-1.5.74.jar",
-                               "sha256":  "3fb9e291e75ef76981884491061a746073dd886f25669af7b5df60fa0d30926d"
+                               "url":  "https://github.com/davidradwan/giantaddons-releases/releases/download/v1.5.79/GiantAddons-mc26.2-1.5.79.jar",
+                               "sha256":  "5c7476a538799e9a4def3b6ba15807b19d5a07c2c8257f0f1287c40c6f456717"
                            }
               }
 }
