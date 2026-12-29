@@ -1,16 +1,16 @@
 {
-    "version":  "1.5.70",
-    "url":  "https://github.com/davidradwan/giantaddons-releases/releases/download/v1.5.70/GiantAddons-1.5.70.jar",
-    "sha256":  "f80c53c9fa908270035cef3effcabb815171b70d1652f75c53c30f3a7ff24436",
-    "notes":  "Mining profit tracker, ore respawn tint, and the chest line shows just your gemstone powder",
+    "version":  "1.5.72",
+    "url":  "https://github.com/davidradwan/giantaddons-releases/releases/download/v1.5.72/GiantAddons-1.5.72.jar",
+    "sha256":  "967cc9157a2ffe00a5f644081636188cff268ddf880232ddcada622bd19b85d2",
+    "notes":  "Mining tracker counts Golemforge copper, Pure ores get the respawn tint, and ores show as their smelted block",
     "files":  {
                   "26.3":  {
-                               "url":  "https://github.com/davidradwan/giantaddons-releases/releases/download/v1.5.70/GiantAddons-1.5.70.jar",
-                               "sha256":  "f80c53c9fa908270035cef3effcabb815171b70d1652f75c53c30f3a7ff24436"
+                               "url":  "https://github.com/davidradwan/giantaddons-releases/releases/download/v1.5.72/GiantAddons-1.5.72.jar",
+                               "sha256":  "967cc9157a2ffe00a5f644081636188cff268ddf880232ddcada622bd19b85d2"
                            },
                   "26.2":  {
-                               "url":  "https://github.com/davidradwan/giantaddons-releases/releases/download/v1.5.70/GiantAddons-mc26.2-1.5.70.jar",
-                               "sha256":  "52b66dcb2e865f25ac960fd790a3b20dc9381f8b4d2d75719f042318d9e954fb"
+                               "url":  "https://github.com/davidradwan/giantaddons-releases/releases/download/v1.5.72/GiantAddons-mc26.2-1.5.72.jar",
+                               "sha256":  "91a2af60471d2b2ceff8bdbb508b3c5d0b65b643e90e8e2bbd1fcce9ee3ef58d"
                            }
               }
 }
