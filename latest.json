@@ -1,16 +1,16 @@
 {
-    "version":  "1.5.79",
-    "url":  "https://github.com/davidradwan/giantaddons-releases/releases/download/v1.5.79/GiantAddons-1.5.79.jar",
-    "sha256":  "4d0fec64de86be4b2828ae28f3b05641dcb3ae6a5e851472248bba8bd4f02b1f",
-    "notes":  "New: Chat Commands for party chat (!cncbunni, !furry, !tibvssyams, !giantsswordyams). Off until you switch it on.",
+    "version":  "1.5.80",
+    "url":  "https://github.com/davidradwan/giantaddons-releases/releases/download/v1.5.80/GiantAddons-1.5.80.jar",
+    "sha256":  "94f432ca27223d76ce5ea900e3091842014a0d102b98e18e52023c16d4399f39",
+    "notes":  "Chat Commands: added !evilgiantsswordyams.",
     "files":  {
                   "26.3":  {
-                               "url":  "https://github.com/davidradwan/giantaddons-releases/releases/download/v1.5.79/GiantAddons-1.5.79.jar",
-                               "sha256":  "4d0fec64de86be4b2828ae28f3b05641dcb3ae6a5e851472248bba8bd4f02b1f"
+                               "url":  "https://github.com/davidradwan/giantaddons-releases/releases/download/v1.5.80/GiantAddons-1.5.80.jar",
+                               "sha256":  "94f432ca27223d76ce5ea900e3091842014a0d102b98e18e52023c16d4399f39"
                            },
                   "26.2":  {
-                               "url":  "https://github.com/davidradwan/giantaddons-releases/releases/download/v1.5.79/GiantAddons-mc26.2-1.5.79.jar",
-                               "sha256":  "5c7476a538799e9a4def3b6ba15807b19d5a07c2c8257f0f1287c40c6f456717"
+                               "url":  "https://github.com/davidradwan/giantaddons-releases/releases/download/v1.5.80/GiantAddons-mc26.2-1.5.80.jar",
+                               "sha256":  "ca02969725d4cdcaa289fffd14c5f66be10fa512e71d61c1555948b532be43cc"
                            }
               }
 }
