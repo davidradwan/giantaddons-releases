@@ -1,16 +1,16 @@
 {
-    "version":  "1.5.80",
-    "url":  "https://github.com/davidradwan/giantaddons-releases/releases/download/v1.5.80/GiantAddons-1.5.80.jar",
-    "sha256":  "94f432ca27223d76ce5ea900e3091842014a0d102b98e18e52023c16d4399f39",
-    "notes":  "Chat Commands: added !evilgiantsswordyams.",
+    "version":  "1.5.81",
+    "url":  "https://github.com/davidradwan/giantaddons-releases/releases/download/v1.5.81/GiantAddons-1.5.81.jar",
+    "sha256":  "ce30f7294de993bd2d62c751a51f42a56e0f6e5386410d54ece402897b755565",
+    "notes":  "Chat Commands: no cooldown, every command is answered.",
     "files":  {
                   "26.3":  {
-                               "url":  "https://github.com/davidradwan/giantaddons-releases/releases/download/v1.5.80/GiantAddons-1.5.80.jar",
-                               "sha256":  "94f432ca27223d76ce5ea900e3091842014a0d102b98e18e52023c16d4399f39"
+                               "url":  "https://github.com/davidradwan/giantaddons-releases/releases/download/v1.5.81/GiantAddons-1.5.81.jar",
+                               "sha256":  "ce30f7294de993bd2d62c751a51f42a56e0f6e5386410d54ece402897b755565"
                            },
                   "26.2":  {
-                               "url":  "https://github.com/davidradwan/giantaddons-releases/releases/download/v1.5.80/GiantAddons-mc26.2-1.5.80.jar",
-                               "sha256":  "ca02969725d4cdcaa289fffd14c5f66be10fa512e71d61c1555948b532be43cc"
+                               "url":  "https://github.com/davidradwan/giantaddons-releases/releases/download/v1.5.81/GiantAddons-mc26.2-1.5.81.jar",
+                               "sha256":  "6d777eac412cae350d627425a89d11aef0526bfa00b75260670bed8d683d786a"
                            }
               }
 }
