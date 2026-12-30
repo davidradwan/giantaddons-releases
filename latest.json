@@ -1,16 +1,16 @@
 {
-    "version":  "1.5.84",
-    "url":  "https://github.com/davidradwan/giantaddons-releases/releases/download/v1.5.84/GiantAddons-1.5.84.jar",
-    "sha256":  "1b76fc2495e5656e3628a9c346205e2c28ab9dee7303b81624ad9a70e2deecaa",
-    "notes":  "Butterfly knife: new 7 second inspect with real weight; the 20 second one is now the rare one",
+    "version":  "1.5.85",
+    "url":  "https://github.com/davidradwan/giantaddons-releases/releases/download/v1.5.85/GiantAddons-1.5.85.jar",
+    "sha256":  "504332b8a90472f236716e97d36ba496270287ea44d6d51f1f117934e0064fed",
+    "notes":  "Butterfly knife: works on the Aspect of the Void, and a remade, far more detailed knife with glowing, bubbling liquid",
     "files":  {
                   "26.3":  {
-                               "url":  "https://github.com/davidradwan/giantaddons-releases/releases/download/v1.5.84/GiantAddons-1.5.84.jar",
-                               "sha256":  "1b76fc2495e5656e3628a9c346205e2c28ab9dee7303b81624ad9a70e2deecaa"
+                               "url":  "https://github.com/davidradwan/giantaddons-releases/releases/download/v1.5.85/GiantAddons-1.5.85.jar",
+                               "sha256":  "504332b8a90472f236716e97d36ba496270287ea44d6d51f1f117934e0064fed"
                            },
                   "26.2":  {
-                               "url":  "https://github.com/davidradwan/giantaddons-releases/releases/download/v1.5.84/GiantAddons-mc26.2-1.5.84.jar",
-                               "sha256":  "b008b3dbf97238b0fd3bcfb23ff2efddfee2318922389ae668dd0be8550491c3"
+                               "url":  "https://github.com/davidradwan/giantaddons-releases/releases/download/v1.5.85/GiantAddons-mc26.2-1.5.85.jar",
+                               "sha256":  "7d4a96208d2a4bb06269b45f369b80cd27fca592c828bebf7fe427773b9ab513"
                            }
               }
 }
