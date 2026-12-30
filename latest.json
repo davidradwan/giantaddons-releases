@@ -1,16 +1,16 @@
 {
-    "version":  "1.5.85",
-    "url":  "https://github.com/davidradwan/giantaddons-releases/releases/download/v1.5.85/GiantAddons-1.5.85.jar",
-    "sha256":  "504332b8a90472f236716e97d36ba496270287ea44d6d51f1f117934e0064fed",
-    "notes":  "Butterfly knife: works on the Aspect of the Void, and a remade, far more detailed knife with glowing, bubbling liquid",
+    "version":  "1.5.86",
+    "url":  "https://github.com/davidradwan/giantaddons-releases/releases/download/v1.5.86/GiantAddons-1.5.86.jar",
+    "sha256":  "60960285468f8839d762a03e9d89d5c2a056a9a3c975ccae610d2c524095a799",
+    "notes":  "Butterfly knife: the rare inspect no longer shows your body, the liquid drains, sounds and a subtle colour effect. New chat command !humansswordyams.",
     "files":  {
                   "26.3":  {
-                               "url":  "https://github.com/davidradwan/giantaddons-releases/releases/download/v1.5.85/GiantAddons-1.5.85.jar",
-                               "sha256":  "504332b8a90472f236716e97d36ba496270287ea44d6d51f1f117934e0064fed"
+                               "url":  "https://github.com/davidradwan/giantaddons-releases/releases/download/v1.5.86/GiantAddons-1.5.86.jar",
+                               "sha256":  "60960285468f8839d762a03e9d89d5c2a056a9a3c975ccae610d2c524095a799"
                            },
                   "26.2":  {
-                               "url":  "https://github.com/davidradwan/giantaddons-releases/releases/download/v1.5.85/GiantAddons-mc26.2-1.5.85.jar",
-                               "sha256":  "7d4a96208d2a4bb06269b45f369b80cd27fca592c828bebf7fe427773b9ab513"
+                               "url":  "https://github.com/davidradwan/giantaddons-releases/releases/download/v1.5.86/GiantAddons-mc26.2-1.5.86.jar",
+                               "sha256":  "4d4f2d77067da06781e354c725e60eebd24faadd03d2207407442f2b3362d775"
                            }
               }
 }
