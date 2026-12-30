@@ -1,16 +1,16 @@
 {
-    "version":  "1.5.82",
-    "url":  "https://github.com/davidradwan/giantaddons-releases/releases/download/v1.5.82/GiantAddons-1.5.82.jar",
-    "sha256":  "edaebd585549b6a922413653d2142db811f01e18e7955fb7942fd0209881de88",
-    "notes":  "Butterfly knife: hold a sword and press \u0027Use knife for this item\u0027 in Inspect Animations",
+    "version":  "1.5.83",
+    "url":  "https://github.com/davidradwan/giantaddons-releases/releases/download/v1.5.83/GiantAddons-1.5.83.jar",
+    "sha256":  "f710522c9a943bb0273f2f40344f1a0ea3266363ec40d9add9175fb71adeb0df",
+    "notes":  "Butterfly knife: during the inspect the knife is now stuck in your chest instead of floating",
     "files":  {
                   "26.3":  {
-                               "url":  "https://github.com/davidradwan/giantaddons-releases/releases/download/v1.5.82/GiantAddons-1.5.82.jar",
-                               "sha256":  "edaebd585549b6a922413653d2142db811f01e18e7955fb7942fd0209881de88"
+                               "url":  "https://github.com/davidradwan/giantaddons-releases/releases/download/v1.5.83/GiantAddons-1.5.83.jar",
+                               "sha256":  "f710522c9a943bb0273f2f40344f1a0ea3266363ec40d9add9175fb71adeb0df"
                            },
                   "26.2":  {
-                               "url":  "https://github.com/davidradwan/giantaddons-releases/releases/download/v1.5.82/GiantAddons-mc26.2-1.5.82.jar",
-                               "sha256":  "89e83b6af96abdf15df8d2f292dbe35915e0b83228b9b65c48fd88fe53bb5190"
+                               "url":  "https://github.com/davidradwan/giantaddons-releases/releases/download/v1.5.83/GiantAddons-mc26.2-1.5.83.jar",
+                               "sha256":  "74e03099bb0490f09f36ba138860246580592855b870db2c2c2d032d1b2ddb13"
                            }
               }
 }
