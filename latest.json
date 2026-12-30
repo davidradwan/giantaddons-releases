@@ -1,16 +1,16 @@
 {
-    "version":  "1.5.81",
-    "url":  "https://github.com/davidradwan/giantaddons-releases/releases/download/v1.5.81/GiantAddons-1.5.81.jar",
-    "sha256":  "ce30f7294de993bd2d62c751a51f42a56e0f6e5386410d54ece402897b755565",
-    "notes":  "Chat Commands: no cooldown, every command is answered.",
+    "version":  "1.5.82",
+    "url":  "https://github.com/davidradwan/giantaddons-releases/releases/download/v1.5.82/GiantAddons-1.5.82.jar",
+    "sha256":  "edaebd585549b6a922413653d2142db811f01e18e7955fb7942fd0209881de88",
+    "notes":  "Butterfly knife: hold a sword and press \u0027Use knife for this item\u0027 in Inspect Animations",
     "files":  {
                   "26.3":  {
-                               "url":  "https://github.com/davidradwan/giantaddons-releases/releases/download/v1.5.81/GiantAddons-1.5.81.jar",
-                               "sha256":  "ce30f7294de993bd2d62c751a51f42a56e0f6e5386410d54ece402897b755565"
+                               "url":  "https://github.com/davidradwan/giantaddons-releases/releases/download/v1.5.82/GiantAddons-1.5.82.jar",
+                               "sha256":  "edaebd585549b6a922413653d2142db811f01e18e7955fb7942fd0209881de88"
                            },
                   "26.2":  {
-                               "url":  "https://github.com/davidradwan/giantaddons-releases/releases/download/v1.5.81/GiantAddons-mc26.2-1.5.81.jar",
-                               "sha256":  "6d777eac412cae350d627425a89d11aef0526bfa00b75260670bed8d683d786a"
+                               "url":  "https://github.com/davidradwan/giantaddons-releases/releases/download/v1.5.82/GiantAddons-mc26.2-1.5.82.jar",
+                               "sha256":  "89e83b6af96abdf15df8d2f292dbe35915e0b83228b9b65c48fd88fe53bb5190"
                            }
               }
 }
