@@ -1,16 +1,16 @@
 {
-    "version":  "1.5.83",
-    "url":  "https://github.com/davidradwan/giantaddons-releases/releases/download/v1.5.83/GiantAddons-1.5.83.jar",
-    "sha256":  "f710522c9a943bb0273f2f40344f1a0ea3266363ec40d9add9175fb71adeb0df",
-    "notes":  "Butterfly knife: during the inspect the knife is now stuck in your chest instead of floating",
+    "version":  "1.5.84",
+    "url":  "https://github.com/davidradwan/giantaddons-releases/releases/download/v1.5.84/GiantAddons-1.5.84.jar",
+    "sha256":  "1b76fc2495e5656e3628a9c346205e2c28ab9dee7303b81624ad9a70e2deecaa",
+    "notes":  "Butterfly knife: new 7 second inspect with real weight; the 20 second one is now the rare one",
     "files":  {
                   "26.3":  {
-                               "url":  "https://github.com/davidradwan/giantaddons-releases/releases/download/v1.5.83/GiantAddons-1.5.83.jar",
-                               "sha256":  "f710522c9a943bb0273f2f40344f1a0ea3266363ec40d9add9175fb71adeb0df"
+                               "url":  "https://github.com/davidradwan/giantaddons-releases/releases/download/v1.5.84/GiantAddons-1.5.84.jar",
+                               "sha256":  "1b76fc2495e5656e3628a9c346205e2c28ab9dee7303b81624ad9a70e2deecaa"
                            },
                   "26.2":  {
-                               "url":  "https://github.com/davidradwan/giantaddons-releases/releases/download/v1.5.83/GiantAddons-mc26.2-1.5.83.jar",
-                               "sha256":  "74e03099bb0490f09f36ba138860246580592855b870db2c2c2d032d1b2ddb13"
+                               "url":  "https://github.com/davidradwan/giantaddons-releases/releases/download/v1.5.84/GiantAddons-mc26.2-1.5.84.jar",
+                               "sha256":  "b008b3dbf97238b0fd3bcfb23ff2efddfee2318922389ae668dd0be8550491c3"
                            }
               }
 }
