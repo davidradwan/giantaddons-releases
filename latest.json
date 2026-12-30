@@ -1,16 +1,16 @@
 {
-    "version":  "1.5.86",
-    "url":  "https://github.com/davidradwan/giantaddons-releases/releases/download/v1.5.86/GiantAddons-1.5.86.jar",
-    "sha256":  "60960285468f8839d762a03e9d89d5c2a056a9a3c975ccae610d2c524095a799",
-    "notes":  "Butterfly knife: the rare inspect no longer shows your body, the liquid drains, sounds and a subtle colour effect. New chat command !humansswordyams.",
+    "version":  "1.5.87",
+    "url":  "https://github.com/davidradwan/giantaddons-releases/releases/download/v1.5.87/GiantAddons-1.5.87.jar",
+    "sha256":  "b536e708af7ba85dc9cee6bb573aa597c3023068c51eef8982fa63b48dffb4cc",
+    "notes":  "Butterfly knife: the inspects look right at every item size (no more long hands), and the colours after the stab are much stronger.",
     "files":  {
                   "26.3":  {
-                               "url":  "https://github.com/davidradwan/giantaddons-releases/releases/download/v1.5.86/GiantAddons-1.5.86.jar",
-                               "sha256":  "60960285468f8839d762a03e9d89d5c2a056a9a3c975ccae610d2c524095a799"
+                               "url":  "https://github.com/davidradwan/giantaddons-releases/releases/download/v1.5.87/GiantAddons-1.5.87.jar",
+                               "sha256":  "b536e708af7ba85dc9cee6bb573aa597c3023068c51eef8982fa63b48dffb4cc"
                            },
                   "26.2":  {
-                               "url":  "https://github.com/davidradwan/giantaddons-releases/releases/download/v1.5.86/GiantAddons-mc26.2-1.5.86.jar",
-                               "sha256":  "4d4f2d77067da06781e354c725e60eebd24faadd03d2207407442f2b3362d775"
+                               "url":  "https://github.com/davidradwan/giantaddons-releases/releases/download/v1.5.87/GiantAddons-mc26.2-1.5.87.jar",
+                               "sha256":  "cbf4e196bdd37dbf28cff99649646281bcea7fe6f50f75bc5967bda6fca57a9d"
                            }
               }
 }
