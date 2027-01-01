@@ -1,16 +1,16 @@
 {
-    "version":  "1.5.87",
-    "url":  "https://github.com/davidradwan/giantaddons-releases/releases/download/v1.5.87/GiantAddons-1.5.87.jar",
-    "sha256":  "b536e708af7ba85dc9cee6bb573aa597c3023068c51eef8982fa63b48dffb4cc",
-    "notes":  "Butterfly knife: the inspects look right at every item size (no more long hands), and the colours after the stab are much stronger.",
+    "version":  "1.5.88",
+    "url":  "https://github.com/davidradwan/giantaddons-releases/releases/download/v1.5.88/GiantAddons-1.5.88.jar",
+    "sha256":  "d8247eefac5e76b8da831900e64fd258e4d2d6fea2536617d470d018d45c6206",
+    "notes":  "Mining: say your mineshaft in party chat and hand leader to a friend in theirs (both off until you switch them on)",
     "files":  {
                   "26.3":  {
-                               "url":  "https://github.com/davidradwan/giantaddons-releases/releases/download/v1.5.87/GiantAddons-1.5.87.jar",
-                               "sha256":  "b536e708af7ba85dc9cee6bb573aa597c3023068c51eef8982fa63b48dffb4cc"
+                               "url":  "https://github.com/davidradwan/giantaddons-releases/releases/download/v1.5.88/GiantAddons-1.5.88.jar",
+                               "sha256":  "d8247eefac5e76b8da831900e64fd258e4d2d6fea2536617d470d018d45c6206"
                            },
                   "26.2":  {
-                               "url":  "https://github.com/davidradwan/giantaddons-releases/releases/download/v1.5.87/GiantAddons-mc26.2-1.5.87.jar",
-                               "sha256":  "cbf4e196bdd37dbf28cff99649646281bcea7fe6f50f75bc5967bda6fca57a9d"
+                               "url":  "https://github.com/davidradwan/giantaddons-releases/releases/download/v1.5.88/GiantAddons-mc26.2-1.5.88.jar",
+                               "sha256":  "be56c6e45c2328007191f114a4c0dffab3b7deb9360464a6ba5ad996f9780c67"
                            }
               }
 }
