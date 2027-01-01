@@ -1,16 +1,16 @@
 {
-    "version":  "1.5.88",
-    "url":  "https://github.com/davidradwan/giantaddons-releases/releases/download/v1.5.88/GiantAddons-1.5.88.jar",
-    "sha256":  "d8247eefac5e76b8da831900e64fd258e4d2d6fea2536617d470d018d45c6206",
-    "notes":  "Mining: say your mineshaft in party chat and hand leader to a friend in theirs (both off until you switch them on)",
+    "version":  "1.5.89",
+    "url":  "https://github.com/davidradwan/giantaddons-releases/releases/download/v1.5.89/GiantAddons-1.5.89.jar",
+    "sha256":  "b5b2e5f147a75b5687340c0b5511cac905c420c09549a0dcada0d24375c48664",
+    "notes":  "Item camos: earn nine looks for every item, from Bronze to Nebula, and pick them in Cosmetics \u003e Camos.",
     "files":  {
                   "26.3":  {
-                               "url":  "https://github.com/davidradwan/giantaddons-releases/releases/download/v1.5.88/GiantAddons-1.5.88.jar",
-                               "sha256":  "d8247eefac5e76b8da831900e64fd258e4d2d6fea2536617d470d018d45c6206"
+                               "url":  "https://github.com/davidradwan/giantaddons-releases/releases/download/v1.5.89/GiantAddons-1.5.89.jar",
+                               "sha256":  "b5b2e5f147a75b5687340c0b5511cac905c420c09549a0dcada0d24375c48664"
                            },
                   "26.2":  {
-                               "url":  "https://github.com/davidradwan/giantaddons-releases/releases/download/v1.5.88/GiantAddons-mc26.2-1.5.88.jar",
-                               "sha256":  "be56c6e45c2328007191f114a4c0dffab3b7deb9360464a6ba5ad996f9780c67"
+                               "url":  "https://github.com/davidradwan/giantaddons-releases/releases/download/v1.5.89/GiantAddons-mc26.2-1.5.89.jar",
+                               "sha256":  "b5dc2dac068d2f379d92042c43e302c270bbef4288165b6da59f865ca09ecbaa"
                            }
               }
 }
