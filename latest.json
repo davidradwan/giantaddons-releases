@@ -1,16 +1,16 @@
 {
-    "version":  "1.5.90",
-    "url":  "https://github.com/davidradwan/giantaddons-releases/releases/download/v1.5.90/GiantAddons-1.5.90.jar",
-    "sha256":  "03b24d1f172284c4261d3731eeca5e45a10bc1b633eae5821583c28852a5e3d5",
-    "notes":  "Camos: new Bronze, Silver, Gold, Diamond, Crystal and Atomic looks, only on weapons and tools, a celebration when you earn one, and the missing previews fixed",
+    "version":  "1.5.91",
+    "url":  "https://github.com/davidradwan/giantaddons-releases/releases/download/v1.5.91/GiantAddons-1.5.91.jar",
+    "sha256":  "64efac6cd04ad275c8a6a3b091188074093b2453d70de938294daa0ccc6fc874",
+    "notes":  "Camos: fixed the fine lines over every camo on enchanted items",
     "files":  {
                   "26.3":  {
-                               "url":  "https://github.com/davidradwan/giantaddons-releases/releases/download/v1.5.90/GiantAddons-1.5.90.jar",
-                               "sha256":  "03b24d1f172284c4261d3731eeca5e45a10bc1b633eae5821583c28852a5e3d5"
+                               "url":  "https://github.com/davidradwan/giantaddons-releases/releases/download/v1.5.91/GiantAddons-1.5.91.jar",
+                               "sha256":  "64efac6cd04ad275c8a6a3b091188074093b2453d70de938294daa0ccc6fc874"
                            },
                   "26.2":  {
-                               "url":  "https://github.com/davidradwan/giantaddons-releases/releases/download/v1.5.90/GiantAddons-mc26.2-1.5.90.jar",
-                               "sha256":  "636b70f32a0f844e4b211dee043dc37b3c7bad2c0658516dc294fb45e0f4a19c"
+                               "url":  "https://github.com/davidradwan/giantaddons-releases/releases/download/v1.5.91/GiantAddons-mc26.2-1.5.91.jar",
+                               "sha256":  "9e33b8a6d46478277a5848558309925d10a001bf311b4fe7ee52037ec558972b"
                            }
               }
 }
