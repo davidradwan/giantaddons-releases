@@ -1,16 +1,16 @@
 {
-    "version":  "1.5.89",
-    "url":  "https://github.com/davidradwan/giantaddons-releases/releases/download/v1.5.89/GiantAddons-1.5.89.jar",
-    "sha256":  "b5b2e5f147a75b5687340c0b5511cac905c420c09549a0dcada0d24375c48664",
-    "notes":  "Item camos: earn nine looks for every item, from Bronze to Nebula, and pick them in Cosmetics \u003e Camos.",
+    "version":  "1.5.90",
+    "url":  "https://github.com/davidradwan/giantaddons-releases/releases/download/v1.5.90/GiantAddons-1.5.90.jar",
+    "sha256":  "03b24d1f172284c4261d3731eeca5e45a10bc1b633eae5821583c28852a5e3d5",
+    "notes":  "Camos: new Bronze, Silver, Gold, Diamond, Crystal and Atomic looks, only on weapons and tools, a celebration when you earn one, and the missing previews fixed",
     "files":  {
                   "26.3":  {
-                               "url":  "https://github.com/davidradwan/giantaddons-releases/releases/download/v1.5.89/GiantAddons-1.5.89.jar",
-                               "sha256":  "b5b2e5f147a75b5687340c0b5511cac905c420c09549a0dcada0d24375c48664"
+                               "url":  "https://github.com/davidradwan/giantaddons-releases/releases/download/v1.5.90/GiantAddons-1.5.90.jar",
+                               "sha256":  "03b24d1f172284c4261d3731eeca5e45a10bc1b633eae5821583c28852a5e3d5"
                            },
                   "26.2":  {
-                               "url":  "https://github.com/davidradwan/giantaddons-releases/releases/download/v1.5.89/GiantAddons-mc26.2-1.5.89.jar",
-                               "sha256":  "b5dc2dac068d2f379d92042c43e302c270bbef4288165b6da59f865ca09ecbaa"
+                               "url":  "https://github.com/davidradwan/giantaddons-releases/releases/download/v1.5.90/GiantAddons-mc26.2-1.5.90.jar",
+                               "sha256":  "636b70f32a0f844e4b211dee043dc37b3c7bad2c0658516dc294fb45e0f4a19c"
                            }
               }
 }
