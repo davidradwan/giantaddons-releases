@@ -1,16 +1,16 @@
 {
-    "version":  "1.5.99",
-    "url":  "https://github.com/davidradwan/giantaddons-releases/releases/download/v1.5.99/GiantAddons-1.5.99.jar",
-    "sha256":  "0fb9260bc5081c76643f3fe8ec05ae44622a6193d1412cffa4868308e30b3e30",
-    "notes":  "Menu clean-up: fixed overlapping text and search, missing icons, empty glint preview, clearer selected options and brighter AMOLED text",
+    "version":  "1.5.100",
+    "url":  "https://github.com/davidradwan/giantaddons-releases/releases/download/v1.5.100/GiantAddons-1.5.100.jar",
+    "sha256":  "b68bbbd6d2f48c0cbf89105744a34cbc669dc3199058e2065b8657f5618215e6",
+    "notes":  "Compact menu: one-line settings that line up, group headings and a description bar",
     "files":  {
                   "26.3":  {
-                               "url":  "https://github.com/davidradwan/giantaddons-releases/releases/download/v1.5.99/GiantAddons-1.5.99.jar",
-                               "sha256":  "0fb9260bc5081c76643f3fe8ec05ae44622a6193d1412cffa4868308e30b3e30"
+                               "url":  "https://github.com/davidradwan/giantaddons-releases/releases/download/v1.5.100/GiantAddons-1.5.100.jar",
+                               "sha256":  "b68bbbd6d2f48c0cbf89105744a34cbc669dc3199058e2065b8657f5618215e6"
                            },
                   "26.2":  {
-                               "url":  "https://github.com/davidradwan/giantaddons-releases/releases/download/v1.5.99/GiantAddons-mc26.2-1.5.99.jar",
-                               "sha256":  "63191d6bd5ca3e89776e1bccc2bcdf60550a1c46e8f26d1672a2629cca3cc5b0"
+                               "url":  "https://github.com/davidradwan/giantaddons-releases/releases/download/v1.5.100/GiantAddons-mc26.2-1.5.100.jar",
+                               "sha256":  "502a17ef602d67f10e6a0e0ba4201bf8cd46a432d86ba74405301bdd0584e378"
                            }
               }
 }
