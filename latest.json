@@ -1,16 +1,16 @@
 {
-    "version":  "1.5.100",
-    "url":  "https://github.com/davidradwan/giantaddons-releases/releases/download/v1.5.100/GiantAddons-1.5.100.jar",
-    "sha256":  "b68bbbd6d2f48c0cbf89105744a34cbc669dc3199058e2065b8657f5618215e6",
-    "notes":  "Compact menu: one-line settings that line up, group headings and a description bar",
+    "version":  "1.6.0",
+    "url":  "https://github.com/davidradwan/giantaddons-releases/releases/download/v1.6.0/GiantAddons-1.6.0.jar",
+    "sha256":  "dddc65a999b15700d30f8562310ccca25468654cb5e66da781339b8dbbda539a",
+    "notes":  "Version 1.6: cleaner, more compact menu",
     "files":  {
                   "26.3":  {
-                               "url":  "https://github.com/davidradwan/giantaddons-releases/releases/download/v1.5.100/GiantAddons-1.5.100.jar",
-                               "sha256":  "b68bbbd6d2f48c0cbf89105744a34cbc669dc3199058e2065b8657f5618215e6"
+                               "url":  "https://github.com/davidradwan/giantaddons-releases/releases/download/v1.6.0/GiantAddons-1.6.0.jar",
+                               "sha256":  "dddc65a999b15700d30f8562310ccca25468654cb5e66da781339b8dbbda539a"
                            },
                   "26.2":  {
-                               "url":  "https://github.com/davidradwan/giantaddons-releases/releases/download/v1.5.100/GiantAddons-mc26.2-1.5.100.jar",
-                               "sha256":  "502a17ef602d67f10e6a0e0ba4201bf8cd46a432d86ba74405301bdd0584e378"
+                               "url":  "https://github.com/davidradwan/giantaddons-releases/releases/download/v1.6.0/GiantAddons-mc26.2-1.6.0.jar",
+                               "sha256":  "4276a89fe650f13d256c9dff3f9f2033a8f54f91e80e0d96403c6973f78d9bf6"
                            }
               }
 }
