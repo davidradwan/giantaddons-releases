@@ -1,16 +1,16 @@
 {
-    "version":  "1.5.97",
-    "url":  "https://github.com/davidradwan/giantaddons-releases/releases/download/v1.5.97/GiantAddons-1.5.97.jar",
-    "sha256":  "0df9d90f3f2342df72d7cb5c0d296a7f53e964c0a5e00b5ed9fe0fe4888ac086",
-    "notes":  "Camos: 25 looks in five tiers. Everything after Gold is new and reacts to looking around, swings, hits and kills in a row.",
+    "version":  "1.5.98",
+    "url":  "https://github.com/davidradwan/giantaddons-releases/releases/download/v1.5.98/GiantAddons-1.5.98.jar",
+    "sha256":  "76609d9676e8ace67986a05b467d9fa4a1b89074347b0eff742ead306a1983ec",
+    "notes":  "Camos: friends who both have Friends sync on now see each other\u0027s camos.",
     "files":  {
                   "26.3":  {
-                               "url":  "https://github.com/davidradwan/giantaddons-releases/releases/download/v1.5.97/GiantAddons-1.5.97.jar",
-                               "sha256":  "0df9d90f3f2342df72d7cb5c0d296a7f53e964c0a5e00b5ed9fe0fe4888ac086"
+                               "url":  "https://github.com/davidradwan/giantaddons-releases/releases/download/v1.5.98/GiantAddons-1.5.98.jar",
+                               "sha256":  "76609d9676e8ace67986a05b467d9fa4a1b89074347b0eff742ead306a1983ec"
                            },
                   "26.2":  {
-                               "url":  "https://github.com/davidradwan/giantaddons-releases/releases/download/v1.5.97/GiantAddons-mc26.2-1.5.97.jar",
-                               "sha256":  "9226e754d640d143a259142e343bb76f960b5b949634b735c6ad5e2cc92d707c"
+                               "url":  "https://github.com/davidradwan/giantaddons-releases/releases/download/v1.5.98/GiantAddons-mc26.2-1.5.98.jar",
+                               "sha256":  "2caee39548fa1a27acb75222fd0eb7de9d6d5b92028612d00cc8778594d6e245"
                            }
               }
 }
