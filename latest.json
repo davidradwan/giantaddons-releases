@@ -1,16 +1,16 @@
 {
-    "version":  "1.5.96",
-    "url":  "https://github.com/davidradwan/giantaddons-releases/releases/download/v1.5.96/GiantAddons-1.5.96.jar",
-    "sha256":  "3de491fa87dd2e862b7188b5e4b94017d8671b8ba716258acbf66af481e39a4d",
-    "notes":  "Camos now work in singleplayer, on plain swords, bows and tools",
+    "version":  "1.5.97",
+    "url":  "https://github.com/davidradwan/giantaddons-releases/releases/download/v1.5.97/GiantAddons-1.5.97.jar",
+    "sha256":  "0df9d90f3f2342df72d7cb5c0d296a7f53e964c0a5e00b5ed9fe0fe4888ac086",
+    "notes":  "Camos: 25 looks in five tiers. Everything after Gold is new and reacts to looking around, swings, hits and kills in a row.",
     "files":  {
                   "26.3":  {
-                               "url":  "https://github.com/davidradwan/giantaddons-releases/releases/download/v1.5.96/GiantAddons-1.5.96.jar",
-                               "sha256":  "3de491fa87dd2e862b7188b5e4b94017d8671b8ba716258acbf66af481e39a4d"
+                               "url":  "https://github.com/davidradwan/giantaddons-releases/releases/download/v1.5.97/GiantAddons-1.5.97.jar",
+                               "sha256":  "0df9d90f3f2342df72d7cb5c0d296a7f53e964c0a5e00b5ed9fe0fe4888ac086"
                            },
                   "26.2":  {
-                               "url":  "https://github.com/davidradwan/giantaddons-releases/releases/download/v1.5.96/GiantAddons-mc26.2-1.5.96.jar",
-                               "sha256":  "e659c05a7ea5e76dea2598fb095d49fc0d594b42bcc7154c862dd7a97fc43051"
+                               "url":  "https://github.com/davidradwan/giantaddons-releases/releases/download/v1.5.97/GiantAddons-mc26.2-1.5.97.jar",
+                               "sha256":  "9226e754d640d143a259142e343bb76f960b5b949634b735c6ad5e2cc92d707c"
                            }
               }
 }
