@@ -1,16 +1,16 @@
 {
-    "version":  "1.5.91",
-    "url":  "https://github.com/davidradwan/giantaddons-releases/releases/download/v1.5.91/GiantAddons-1.5.91.jar",
-    "sha256":  "64efac6cd04ad275c8a6a3b091188074093b2453d70de938294daa0ccc6fc874",
-    "notes":  "Camos: fixed the fine lines over every camo on enchanted items",
+    "version":  "1.5.92",
+    "url":  "https://github.com/davidradwan/giantaddons-releases/releases/download/v1.5.92/GiantAddons-1.5.92.jar",
+    "sha256":  "76279b1b7c6fda56f346b1b0eb1eb10added42af2d390e274ffa4563205858e4",
+    "notes":  "Camos: no enchantment shine, real metal looks without white on gold, everything from Diamond up moves, and a thin even glow",
     "files":  {
                   "26.3":  {
-                               "url":  "https://github.com/davidradwan/giantaddons-releases/releases/download/v1.5.91/GiantAddons-1.5.91.jar",
-                               "sha256":  "64efac6cd04ad275c8a6a3b091188074093b2453d70de938294daa0ccc6fc874"
+                               "url":  "https://github.com/davidradwan/giantaddons-releases/releases/download/v1.5.92/GiantAddons-1.5.92.jar",
+                               "sha256":  "76279b1b7c6fda56f346b1b0eb1eb10added42af2d390e274ffa4563205858e4"
                            },
                   "26.2":  {
-                               "url":  "https://github.com/davidradwan/giantaddons-releases/releases/download/v1.5.91/GiantAddons-mc26.2-1.5.91.jar",
-                               "sha256":  "9e33b8a6d46478277a5848558309925d10a001bf311b4fe7ee52037ec558972b"
+                               "url":  "https://github.com/davidradwan/giantaddons-releases/releases/download/v1.5.92/GiantAddons-mc26.2-1.5.92.jar",
+                               "sha256":  "ddc97c9ec24285233af5b797c5930c316dd47d66f0c704ac7b794a150058a647"
                            }
               }
 }
