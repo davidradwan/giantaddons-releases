@@ -1,16 +1,16 @@
 {
-    "version":  "1.5.98",
-    "url":  "https://github.com/davidradwan/giantaddons-releases/releases/download/v1.5.98/GiantAddons-1.5.98.jar",
-    "sha256":  "76609d9676e8ace67986a05b467d9fa4a1b89074347b0eff742ead306a1983ec",
-    "notes":  "Camos: friends who both have Friends sync on now see each other\u0027s camos.",
+    "version":  "1.5.99",
+    "url":  "https://github.com/davidradwan/giantaddons-releases/releases/download/v1.5.99/GiantAddons-1.5.99.jar",
+    "sha256":  "0fb9260bc5081c76643f3fe8ec05ae44622a6193d1412cffa4868308e30b3e30",
+    "notes":  "Menu clean-up: fixed overlapping text and search, missing icons, empty glint preview, clearer selected options and brighter AMOLED text",
     "files":  {
                   "26.3":  {
-                               "url":  "https://github.com/davidradwan/giantaddons-releases/releases/download/v1.5.98/GiantAddons-1.5.98.jar",
-                               "sha256":  "76609d9676e8ace67986a05b467d9fa4a1b89074347b0eff742ead306a1983ec"
+                               "url":  "https://github.com/davidradwan/giantaddons-releases/releases/download/v1.5.99/GiantAddons-1.5.99.jar",
+                               "sha256":  "0fb9260bc5081c76643f3fe8ec05ae44622a6193d1412cffa4868308e30b3e30"
                            },
                   "26.2":  {
-                               "url":  "https://github.com/davidradwan/giantaddons-releases/releases/download/v1.5.98/GiantAddons-mc26.2-1.5.98.jar",
-                               "sha256":  "2caee39548fa1a27acb75222fd0eb7de9d6d5b92028612d00cc8778594d6e245"
+                               "url":  "https://github.com/davidradwan/giantaddons-releases/releases/download/v1.5.99/GiantAddons-mc26.2-1.5.99.jar",
+                               "sha256":  "63191d6bd5ca3e89776e1bccc2bcdf60550a1c46e8f26d1672a2629cca3cc5b0"
                            }
               }
 }
