@@ -1,16 +1,16 @@
 {
-    "version":  "1.6.1",
-    "url":  "https://github.com/davidradwan/giantaddons-releases/releases/download/v1.6.1/GiantAddons-1.6.1.jar",
-    "sha256":  "5682f360a93ef6fb1312b2d42bf42a7072dcf72485e75b62d6ca65403131d07f",
-    "notes":  "Description bar has more space; version number visible again",
+    "version":  "1.6.2",
+    "url":  "https://github.com/davidradwan/giantaddons-releases/releases/download/v1.6.2/GiantAddons-1.6.2.jar",
+    "sha256":  "426d48888fb8ffdb930b38a0c706eeaafc41bdc3e57e06f61ac2fbe1a06f3c17",
+    "notes":  "Description bar text now blurs smoothly between settings",
     "files":  {
                   "26.3":  {
-                               "url":  "https://github.com/davidradwan/giantaddons-releases/releases/download/v1.6.1/GiantAddons-1.6.1.jar",
-                               "sha256":  "5682f360a93ef6fb1312b2d42bf42a7072dcf72485e75b62d6ca65403131d07f"
+                               "url":  "https://github.com/davidradwan/giantaddons-releases/releases/download/v1.6.2/GiantAddons-1.6.2.jar",
+                               "sha256":  "426d48888fb8ffdb930b38a0c706eeaafc41bdc3e57e06f61ac2fbe1a06f3c17"
                            },
                   "26.2":  {
-                               "url":  "https://github.com/davidradwan/giantaddons-releases/releases/download/v1.6.1/GiantAddons-mc26.2-1.6.1.jar",
-                               "sha256":  "226364944e97a9e85fa0f6bad9112b97a6061aedfa584e25d12dadebffe91198"
+                               "url":  "https://github.com/davidradwan/giantaddons-releases/releases/download/v1.6.2/GiantAddons-mc26.2-1.6.2.jar",
+                               "sha256":  "7def8331ec4ceb4fd5d2837b345b67994e83395a28062c30c6fe0f4fa62a855e"
                            }
               }
 }
