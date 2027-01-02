@@ -1,16 +1,16 @@
 {
-    "version":  "1.5.93",
-    "url":  "https://github.com/davidradwan/giantaddons-releases/releases/download/v1.5.93/GiantAddons-1.5.93.jar",
-    "sha256":  "1d4c9d7c9a74d911641775a429d0d85c13d9360408cf05238b170f117efa1f98",
-    "notes":  "Camos: reflective Bronze, Silver and Gold that mirror as you move, and much finer Diamond and Crystal",
+    "version":  "1.5.94",
+    "url":  "https://github.com/davidradwan/giantaddons-releases/releases/download/v1.5.94/GiantAddons-1.5.94.jar",
+    "sha256":  "eaf04f9dc610ebabac194913344baf694f9a44e17492588b0e56703bbd5c270f",
+    "notes":  "Camos: new sparkling Diamond and Crystal at full brightness, and lighter reflections on Bronze, Silver and Gold",
     "files":  {
                   "26.3":  {
-                               "url":  "https://github.com/davidradwan/giantaddons-releases/releases/download/v1.5.93/GiantAddons-1.5.93.jar",
-                               "sha256":  "1d4c9d7c9a74d911641775a429d0d85c13d9360408cf05238b170f117efa1f98"
+                               "url":  "https://github.com/davidradwan/giantaddons-releases/releases/download/v1.5.94/GiantAddons-1.5.94.jar",
+                               "sha256":  "eaf04f9dc610ebabac194913344baf694f9a44e17492588b0e56703bbd5c270f"
                            },
                   "26.2":  {
-                               "url":  "https://github.com/davidradwan/giantaddons-releases/releases/download/v1.5.93/GiantAddons-mc26.2-1.5.93.jar",
-                               "sha256":  "92256541e6a71d09e1ca46fb9c44e77c940385e02b1beeae4aec10ffe763ebff"
+                               "url":  "https://github.com/davidradwan/giantaddons-releases/releases/download/v1.5.94/GiantAddons-mc26.2-1.5.94.jar",
+                               "sha256":  "fa989e26ffe02cd893b56ee9c4fa1b14ee7d325ca10729f4cb263cd1db2bf1c2"
                            }
               }
 }
