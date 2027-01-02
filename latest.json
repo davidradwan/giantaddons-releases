@@ -1,16 +1,16 @@
 {
-    "version":  "1.5.95",
-    "url":  "https://github.com/davidradwan/giantaddons-releases/releases/download/v1.5.95/GiantAddons-1.5.95.jar",
-    "sha256":  "e98f0f5902245f2cba91b756fddcd73ec907b15011016dd19a737fbcb3294724",
-    "notes":  "Camos: Silver now shows at full brightness in your hand",
+    "version":  "1.5.96",
+    "url":  "https://github.com/davidradwan/giantaddons-releases/releases/download/v1.5.96/GiantAddons-1.5.96.jar",
+    "sha256":  "3de491fa87dd2e862b7188b5e4b94017d8671b8ba716258acbf66af481e39a4d",
+    "notes":  "Camos now work in singleplayer, on plain swords, bows and tools",
     "files":  {
                   "26.3":  {
-                               "url":  "https://github.com/davidradwan/giantaddons-releases/releases/download/v1.5.95/GiantAddons-1.5.95.jar",
-                               "sha256":  "e98f0f5902245f2cba91b756fddcd73ec907b15011016dd19a737fbcb3294724"
+                               "url":  "https://github.com/davidradwan/giantaddons-releases/releases/download/v1.5.96/GiantAddons-1.5.96.jar",
+                               "sha256":  "3de491fa87dd2e862b7188b5e4b94017d8671b8ba716258acbf66af481e39a4d"
                            },
                   "26.2":  {
-                               "url":  "https://github.com/davidradwan/giantaddons-releases/releases/download/v1.5.95/GiantAddons-mc26.2-1.5.95.jar",
-                               "sha256":  "d911c4b2b360c6a04b368deeb46af4aaf3521a70eef44857659343849d1d3af8"
+                               "url":  "https://github.com/davidradwan/giantaddons-releases/releases/download/v1.5.96/GiantAddons-mc26.2-1.5.96.jar",
+                               "sha256":  "e659c05a7ea5e76dea2598fb095d49fc0d594b42bcc7154c862dd7a97fc43051"
                            }
               }
 }
